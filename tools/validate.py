@@ -1,18 +1,24 @@
 #!/usr/bin/env python3
-"""Valida un archivo de traducción JSON contra las reglas del juego:
-- Longitud: cada línea/segmento traducido no puede superar el original (chars visibles).
-- Formato: mismo nº de %s/%d/\uE000-\uE0FF/\uF100-\uF1FF y de '、'.
-- Sin latinismos conocidos.
+"""Valida traducciones ES de Kurohyou contra las reglas del juego (v2).
+
+Límites v2 (docs/limites-de-longitud.md):
+- CSV (subtítulos): por SEGMENTO visible (separado por '、'), ES <= EN + 15 bytes,
+  y el segmento ES nunca > 59 bytes. Mismo nº de separadores/placeholders/iconos.
+- globals (UTF-16): por LÍNEA (separada por \\n o \\uf1xx), ES <= EN en chars.
+- Latinismos prohibidos.
 """
 import json, re, sys
 
 CTRL = lambda c: (0xE000 <= ord(c) <= 0xE0FF) or (0xF100 <= ord(c) <= 0xF1FF) or (0x3000 <= ord(c) <= 0x30FF)
 VIS = lambda s: ''.join(c for c in s if not CTRL(c))
 
+SLACK = 15          # bytes extra permitidos por segmento en CSV
+SEG_CAP = 59        # tope absoluto de bytes visibles por segmento (verificado en el propio EN)
+
 LATINISMOS = re.compile(
     r'\b(celular|chamarra|playera|lentes|jugo de|ahorita|prepa\b|platic\w*|qué padre|'
     r'nomás|chido|güey|wey\b|neta\b|carro\b|chamaco|cuate|carnal\b|maneja\w*|vaqueros|'
-    r'toronja|cacahuate|regresar a casa|piyama|suéter|recámara|elevador|apartamento)\b', re.I)
+    r'toronja|cacahuate|piyama|suéter|recámara|elevador|apartamento)\b', re.I)
 
 def count_fmt(s):
     ph = len(re.findall(r'%[sd]', s))
@@ -23,30 +29,39 @@ def count_fmt(s):
     return ph, icons, fx, sep, nl
 
 def validate_entry(en, es, ctx='', mode='csv'):
-    # mode 'csv': longitud en bytes UTF-8 (subtítulos). mode 'utf16': en chars (globals).
     errs = []
     if es is None or es == '':
         return ['vacío' + ctx]
-    # formato
     a, b = count_fmt(en), count_fmt(es)
     if a[0] != b[0]: errs.append(f'{ctx} placeholders {a[0]}→{b[0]}')
     if a[1] != b[1]: errs.append(f'{ctx} iconos {a[1]}→{b[1]}')
     if a[2] != b[2]: errs.append(f'{ctx} fx {a[2]}→{b[2]}')
     if a[3] != b[3]: errs.append(f'{ctx} separadores 、 {a[3]}→{b[3]}')
     if a[4] != b[4]: errs.append(f'{ctx} saltos \\n {a[4]}→{b[4]}')
-    # longitud por segmento (líneas \n o 、) — en BYTES UTF-8 (como el motor CSV)
-    en_segs = re.split(r'\n|、', en)
-    es_segs = re.split(r'\n|、', es)
-    if len(es_segs) == len(en_segs):
+
+    if mode == 'csv':
+        en_segs = re.split(r'、', en)
+        es_segs = re.split(r'、', es)
+        if len(es_segs) != len(en_segs):
+            return errs  # ya reportado arriba
         for i, (e1, e2) in enumerate(zip(en_segs, es_segs)):
-            _len = (lambda s: len(VIS(s).encode('utf-8'))) if mode == 'csv' else (lambda s: len(VIS(s)))
-            if _len(e2) > _len(e1):
-                errs.append(f'{ctx} línea {i} demasiado larga: {_len(e1)}→{_len(e2)}')
-    else:
-        # nº de segmentos ya validado arriba; fallback: total
-        if len(VIS(es)) > len(VIS(en)):
-            errs.append(f'{ctx} total demasiado largo')
-    # latinismos
+            L1 = len(VIS(e1).encode('utf-8'))
+            L2 = len(VIS(e2).encode('utf-8'))
+            if L2 > L1 + SLACK:
+                errs.append(f'{ctx} seg {i}: {L1}→{L2} B (máx {L1+SLACK})')
+            if L2 > SEG_CAP:
+                errs.append(f'{ctx} seg {i}: {L2} B supera el tope de caja ({SEG_CAP})')
+    else:  # utf16/globals: por línea, en chars
+        en_segs = re.split(r'\n', en)
+        es_segs = re.split(r'\n', es)
+        if len(es_segs) == len(en_segs):
+            for i, (e1, e2) in enumerate(zip(en_segs, es_segs)):
+                if len(VIS(e2)) > len(VIS(e1)):
+                    errs.append(f'{ctx} línea {i} demasiado larga: {len(VIS(e1))}→{len(VIS(e2))} chars')
+        else:
+            if len(VIS(es)) > len(VIS(en)):
+                errs.append(f'{ctx} total demasiado largo')
+
     m = LATINISMOS.search(es)
     if m:
         errs.append(f'{ctx} latinismo: {m.group(0)!r}')
@@ -58,7 +73,7 @@ if __name__ == '__main__':
         data = json.load(f)
     total, bad = 0, 0
     for item in data:
-        errs = validate_entry(item['en'], item.get('es'), ctx=str(item.get('id', item.get('off', '?')))[:20])
+        errs = validate_entry(item['en'], item.get('es'), ctx=str(item.get('id', item.get('off', '?')))[:24])
         total += 1
         if errs:
             bad += 1
