@@ -1,0 +1,8 @@
+*.iso
+*.cpk
+*.bin
+extracted/
+en_cpk/
+en_globals/
+en_scaleform/
+__pycache__/
