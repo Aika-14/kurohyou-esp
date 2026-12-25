@@ -7,6 +7,10 @@ Fuentes:
   2. en_scaleform/scaleform/*/*.csv -> subtítulos de las escenas (texto UTF-8)
 """
 import json, os, re, glob
+import os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))  # ~/kurohyou
+os.chdir(ROOT)
 
 def extract_utf16_strings(data, minlen=3):
     """Extrae strings UTF-16LE imprimibles con sus offsets."""
