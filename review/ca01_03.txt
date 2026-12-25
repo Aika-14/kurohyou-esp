@@ -1,0 +1,125 @@
+(54,104)
+¿Qué necesitas?
+
+(104,149)
+No pareces herido、¿qué haces aquí?
+
+(176,195)
+¿Qué es este sitio?
+
+(214,245)
+Ah...
+
+(245,312)
+Tú eres Ukyo Tatsuya, ¿verdad?
+
+(312,390)
+Como ves、esto es la enfermería.
+
+(406,435)
+¿Enfermería?
+
+(446,485)
+Si traemos a un herido
+
+(485,536)
+a un hospital normal、
+
+(536,659)
+llamarían a la policía al instante.
+
+(659,720)
+Me llamo Kudo Saki.
+
+(809,855)
+Ese hombre...
+
+(855,913)
+es el jefe de esta enfermería.
+
+(913,953)
+Se llama Amamiya Taizan.
+
+(-1,-1)
+?
+
+(1060,1141)
+Mm, nunca has
+
+(1141,1228)
+entrenado、 ¿verdad?
+
+(1228,1329)
+Estos músculos tan flexibles...
+
+(1329,1352)
+no están nada mal.
+
+(1373,1433)
+¿Crees que puedes tocarme así como así?
+
+(1435,1521)
+Je、tienes agallas.
+
+(1521,1612)
+Tu rival es un tal TOMOKI,
+
+(1612,1686)
+karateka、estudiante de 4.º en Kurogakukan.
+
+(1686,1772)
+Debutará como profesional el año que viene
+
+(1772,1815)
+en un grupo de lucha.
+
+(1854,1903)
+Si va a debutar...
+
+(1903,1938)
+¿qué hace en un sitio así?
+
+(1952,2021)
+Los aficionados ya no le suponen reto
+
+(2021,2072)
+para él、y vino aquí 
+
+(2072,2103)
+a ponerse a prueba.
+
+(-1,-1)
+?
+
+(2152,2227)
+En la última pelea、venció a un cinturón negro
+
+(2227,2284)
+de karate con una sola patada frontal.
+
+(2284,2331)
+Si cruzáis golpes...
+
+(2331,2377)
+no serás rival para él.
+
+(2385,2408)
+¿Y eso qué da?
+
+(-1,-1)
+?
+
+(2449,2511)
+No importa
+
+(2511,2551)
+quién sea mi rival.
+
+(2565,2602)
+¿Ah, sí...?
+
+(2602,2648)
+¿Por qué no te preparas ya?
+
+(2648,2678)
+Ve al vestuario.

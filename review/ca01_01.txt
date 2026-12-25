@@ -1,0 +1,134 @@
+(542,596)
+¿Lo hacemos en serio?
+
+(639,703)
+¿Cobarde、Yusuke?
+
+(821,877)
+¡C-claro que no!
+
+(892,951)
+Si tienes miedo、largo de aquí.
+
+(951,1006)
+Gilipollas inútil...
+
+(1022,1091)
+¡Ey! ¡¿Qué me acabas de llamar!?
+
+(1109,1174)
+¿Ah, sí? ¿Quieres liarte?
+
+(1180,1261)
+Dejadlo ya, chicos...
+
+(1373,1413)
+Tenma...
+
+(1413,1473)
+Si tú también tienes miedo、piérdete.
+
+(1492,1587)
+Tatsuya... cabrón...
+
+(1673,1718)
+Mira que está este...
+
+(1718,1777)
+No pienso meterme en otra de
+
+(1777,1849)
+las ideas estúpidas de Tatsuya.
+
+(1849,1912)
+¡Bah! Es el mismo
+
+(1912,1969)
+el cabrón de siempre.
+
+(1990,2024)
+¡¿Cómo has dicho!?
+
+(2037,2074)
+Digo que eres un gilipollas
+
+(2074,2135)
+¡que solo sabe pegarse!
+
+(2228,2278)
+¡Inútil!
+
+(2278,2330)
+¡No me provoques!
+
+(2365,2430)
+¡¿Pero qué haces!?
+
+(2430,2475)
+Siempre te cabreas
+
+(2475,2504)
+a la mínima
+
+(2504,2550)
+porque eres un cabrón!
+
+(2550,2609)
+¡¿Quién iba a aguantarte!?
+
+(2621,2648)
+¡Cabrón!
+
+(2673,2691)
+¡Aparta!
+
+(2705,2761)
+No quería decir esto、pero...
+
+(2766,2781)
+¿Eh?
+
+(2794,2822)
+Tú...
+
+(2822,2881)
+en el insti ya te venías arriba así.
+
+(2881,2926)
+Por eso te expulsaron、¿recuerdas?
+
+(-1,-1)
+...
+
+(2968,3038)
+Así que... cálmate.
+
+(3116,3172)
+¡¿O sea que le das la razón!?
+
+(3242,3326)
+Tatsuya... contigo no puedo.
+
+(3326,3392)
+No vamos a ir contigo.
+
+(3392,3417)
+Vámonos.
+
+(3448,3495)
+¡Ve a que te maten, allá tú!
+
+(3495,3543)
+¡Escoria de mierda!
+
+(-1,-1)
+...
+
+(3656,3714)
+No los necesito.
+
+(3759,3813)
+Solo necesito... poder.
+
+(3813,3851)
+...

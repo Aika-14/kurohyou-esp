@@ -1,0 +1,203 @@
+(96,118)
+Mierda...
+
+(214,289)
+No necesito ese jaleo perturbando,la tranquilidad...
+
+(355,438)
+La... he cagado...
+
+(542,612)
+No basta
+
+(612,693)
+con que un fuerte solo busque la victoria.
+
+(693,783)
+Debe seguir su filosofía en todo momento.
+
+(849,919)
+Tus experiencias serán
+
+(919,959)
+lo que cree tu filosofía.
+
+(-1,-1)
+!
+
+(1110,1165)
+Mis experiencias...
+
+(1194,1257)
+Mi... filosofía...
+
+(1348,1475)
+Me pregunto qué hará ahora...
+
+(1622,1658)
+¿De qué quieres hablar?
+
+(1696,1762)
+He oído que un detective me está buscando.
+
+(1762,1782)
+¿Sabes algo?
+
+(1796,1832)
+¿Un detective?
+
+(1832,1852)
+¿Quién?
+
+(1862,1893)
+Un tal 'Takenaka'.
+
+(1903,2014)
+¿Takenaka? Nunca lo he oído.
+
+(2014,2056)
+¿De antidelincuencia?
+
+(2067,2091)
+No、de la sección de menores.
+
+(2189,2221)
+¿Te parece gracioso?
+
+(2231,2313)
+Estás en libertad condicional、¿no?
+
+(2313,2402)
+Solo se preocupan porque,no has dado señales de vida.
+
+(2421,2477)
+Quizá...
+
+(2477,2508)
+Perdón、 pero...
+
+(2508,2581)
+aún no me fío nada de ti.
+
+(-1,-1)
+!
+
+(2645,2689)
+He oído...
+
+(2689,2734)
+que al que vencí le pagaron más
+
+(2734,2800)
+del doble de lo que a mí me dieron.
+
+(-1,-1)
+!
+
+(2851,2876)
+Si vas
+
+(2876,2948)
+a manipular el dinero de los combates
+
+(2948,3022)
+a mis espaldas、¿cómo voy a fiarme?
+
+(3022,3098)
+Dijiste que sería libre,al ganar 10 combates seguidos.
+
+(3098,3169)
+¿Cómo sé que no lo dices
+
+(3169,3226)
+y que luego no me venderás
+
+(3226,3283)
+a la policía!?
+
+(3296,3369)
+¿No estás contento con
+
+(3369,3396)
+el dinero que te pagué?
+
+(3399,3435)
+¡Claro que no!
+
+(3435,3480)
+¡Le gané a Hyuga!
+
+(3484,3523)
+Tatsuya...
+
+(3523,3609)
+Fuera del ring、de verdad
+
+(3609,3687)
+que no tienes ni idea...
+
+(3689,3710)
+¡¿Qué!?
+
+(3718,3780)
+¿Crees que te iba a dar
+
+(3780,3863)
+el dinero suficiente para escapar?
+
+(-1,-1)
+!
+
+(3883,3944)
+Aunque、aunque tuvieras ese dinero
+
+(3944,4033)
+mis hombres siempre te vigilan.
+
+(4033,4068)
+Está bien.
+
+(4068,4157)
+La próxima vez te daré más dinero.
+
+(4167,4174)
+Tsk...
+
+(4320,4374)
+¿Delatados?
+
+(4374,4429)
+Mierda...
+
+(4429,4524)
+Alguien nos habrá chivado,a la policía otra vez...
+
+(4524,4579)
+Vale、voy para allá.
+
+(4593,4614)
+¿Qué ha sido eso?
+
+(4623,4697)
+No es asunto tuyo.
+
+(4697,4765)
+Si quieres ganar algo de dinero ahora、
+
+(4765,4828)
+hay trabajo de limpieza.
+
+(4830,4849)
+¡¿Limpieza!?
+
+(4860,4917)
+Regento un local de alterne、
+
+(4917,4968)
+pero está cerrado temporalmente.
+
+(4968,5035)
+Puedes ayudar a limpiar si quieres.
+
+(5044,5087)
+¡¿Y por qué coño iba a hacerlo!?

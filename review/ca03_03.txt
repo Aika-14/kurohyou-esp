@@ -1,0 +1,284 @@
+(192,225)
+Tsk...
+
+(266,315)
+Vaya、vaya...
+
+(315,417)
+Si es Ukyo Tatsuya.
+
+(479,513)
+Yuki...
+
+(556,631)
+No parece que ganes
+
+(631,687)
+la vida honestamente...
+
+(714,780)
+Perdona、no tengo tiempo para esto.
+
+(808,859)
+Antes...
+
+(859,936)
+Takenaka-san te estaba buscando.
+
+(-1,-1)
+!
+
+(959,1072)
+Me preguntó si te había visto últimamente...
+
+(1098,1156)
+¡¿Qué coño le dijiste!?
+
+(1146,1277)
+Yo... le dije que no eras mi alumno、
+
+(1277,1348)
+así que no te había visto...
+
+(1374,1437)
+Si le hablas de mí...
+
+(1437,1517)
+te daré una paliza peor que la última vez.
+
+(1517,1575)
+¿Entendido、Yuki!?
+
+(1637,1726)
+Nunca olvidaré el nombre,de ese teacher escoria...
+
+(1844,1935)
+Cuando Tenma y yo chuleábamos,dinero a otros alumnos...
+
+(1935,1988)
+Yuki fue quien nos delató.
+
+(2044,2075)
+¿Cómo te llamas?
+
+(2099,2154)
+Me detuvieron
+
+(2154,2221)
+y me expulsaron del insti...
+
+(2221,2238)
+Pero...
+
+(2307,2372)
+¡¿Cómo pudiste llamar a la policía!?
+
+(2372,2430)
+¡Si te dices profesor!
+
+(2430,2515)
+¡Bah! ¡Eres patético!
+
+(2515,2543)
+Si tienes un problema、
+
+(2543,2606)
+¡dímelo a la cara!
+
+(2722,2776)
+¡Eres un maldito cobarde!
+
+(-1,-1)
+!
+
+(2804,2871)
+Ahora、¡disculpate!
+
+(2957,3026)
+Lo... siento mucho.
+
+(3064,3136)
+Si me vuelves a delatar...
+
+(3136,3167)
+te mato.
+
+(3213,3269)
+Pero、un año después...
+
+(3269,3394)
+Me peleé con el capitán,del karate de otro insti...
+
+(3394,3482)
+Gané、pero quedó mal parado.
+
+(3515,3570)
+¿Agresión y lesiones?
+
+(3570,3622)
+¡Ni de coña!
+
+(3622,3701)
+¡Solo fueron dos tíos peleando!
+
+(3701,3771)
+¿Por qué solo me detienen a mí?
+
+(3771,3807)
+¡Qué mierda de sistema!
+
+(3827,3867)
+Esa lógica...
+
+(3867,3948)
+no se aplica a tu caso.
+
+(3948,4023)
+No con tus antecedentes.
+
+(-1,-1)
+!
+
+(4060,4120)
+No lo hagas peor.
+
+(4120,4178)
+Lo único que puedes hacer ahora es
+
+(4178,4244)
+intentar hacer lo correcto.
+
+(4244,4315)
+Entra en un programa de
+
+(4315,4385)
+reinserción y empieza de nuevo.
+
+(4385,4422)
+¿Me equivoco?
+
+(4422,4485)
+Es por tu propio bien.
+
+(4512,4560)
+Si no me hubieras delatado por lo de la extorsión
+
+(4560,4633)
+nunca acabaría、en el correccional!
+
+(4633,4669)
+¿Lo sabías?
+
+(4694,4734)
+Sí...
+
+(4734,4774)
+Lo sé...
+
+(4873,4916)
+Madre mía...
+
+(4916,4995)
+Parece que la reinserción no le sirvió de nada.
+
+(4995,5106)
+El correccional es un robo,dinero público tirado...
+
+(5148,5219)
+¿Dijo algo Takenaka?
+
+(5235,5290)
+No... La verdad es que no.
+
+(5290,5378)
+Solo te estaba buscando.
+
+(5393,5425)
+Ah... vale、entonces.
+
+(5456,5497)
+¿Qué...
+
+(5497,5539)
+te da tanto miedo?
+
+(5846,5892)
+¡Eh!
+
+(5892,5942)
+Chocaste con mi colega y
+
+(5942,6015)
+le dislocaste el hombro.
+
+(6015,6059)
+¡¿Qué vas a hacer al respecto、eh!?
+
+(6071,6137)
+¡Ay! ¡Me duele muchísimo!
+
+(6137,6226)
+¡Mamá! ¡Mamá!
+
+(6241,6378)
+Eh、¿no vas a disculparte?
+
+(6378,6471)
+¿Y si pagas una indemnización?
+
+(6499,6589)
+¿A qué insti vais vosotros?
+
+(6610,6681)
+¿Mm? ¿El insti?
+
+(6681,6752)
+Hace siglos que no vamos.
+
+(6763,6819)
+Tiene sentido...
+
+(6819,6906)
+Deberíais estudiar de verdad、
+
+(6906,6962)
+¡o acabaréis aún más tontos!
+
+(6966,7042)
+¡¿Eh?! ¡¿Qué has dicho、
+
+(7042,7077)
+viejo!
+
+(7088,7133)
+No soy ningún viejo.
+
+(7133,7185)
+Soy un profesor.
+
+(7185,7264)
+Llamadme Yuki-sensei.
+
+(7264,7351)
+Sois alumnos sin provecho.
+
+(7353,7413)
+¡Vete a la mierda!
+
+(7424,7524)
+Veo que vuestro tutor os enseñó fatal.
+
+(7524,7604)
+No enseñaros modales básicos...
+
+(7604,7656)
+Pero、no quiero
+
+(7656,7725)
+crear más alumnos
+
+(7725,7793)
+como Tatsuya-kun...
+
+(7793,7873)
+Es hora de la lección.

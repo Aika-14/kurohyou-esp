@@ -1,0 +1,299 @@
+(-1,-1)
+...
+
+(80,119)
+¿Puedo ganar...
+
+(133,169)
+contra Hyuga...?
+
+(214,236)
+¿Tienes miedo?
+
+(262,292)
+¿Qué has dicho?
+
+(302,352)
+El cuerpo no miente.
+
+(400,460)
+¿Qué es... esto?
+
+(505,528)
+¡A ver!
+
+(552,618)
+Tendrás que aceptarlo.
+
+(651,708)
+¿Aceptar qué?
+
+(725,791)
+Tienes miedo ahora mismo.
+
+(807,824)
+¿Mm?
+
+(839,938)
+Le tienes miedo a Hyuga.
+
+(956,1033)
+¿Por qué crees eso?
+
+(1051,1081)
+Bueno...
+
+(1097,1146)
+Lo veo en tu cuerpo.
+
+(1157,1203)
+Hyuga tiene algo
+
+(1211,1275)
+que tú no tienes...
+
+(1308,1349)
+Pero、supongo que eso es bueno.
+
+(1395,1441)
+Seguro que lo descubrirás.
+
+(1539,1583)
+¿Seguro de esto?
+
+(1590,1638)
+Tatsuya va a perder.
+
+(1647,1702)
+Es demasiado importante...
+
+(1702,1765)
+quizá podemos esperar un poco más...
+
+(1775,1848)
+Jejeje...
+
+(1848,1887)
+No podríamos pedir mejor combate
+
+(1887,1945)
+que este.
+
+(1950,2041)
+Pero... sus niveles son demasiado distintos...
+
+(2054,2104)
+Hyuga entrará apaleando
+
+(2104,2173)
+a Tatsuya con todo su poder.
+
+(2173,2242)
+La mayoría pensará que
+
+(2242,2356)
+Tatsuya no tiene la más mínima opción de ganar.
+
+(2366,2405)
+¡Exacto!
+
+(2405,2469)
+Así que en vez de lanzarlo contra Hyuga...
+
+(2479,2568)
+Mira cuántas apuestas hemos recibido.
+
+(2648,2732)
+V-vaya...
+
+(2732,2818)
+Pero、si las apuestas son tan desiguales、
+
+(2818,2880)
+¿no echará a la gente atrás?
+
+(2887,2915)
+¡No!
+
+(2915,2987)
+Esta diferencia de cuotas
+
+(2987,3073)
+es justo lo que necesita este combate.
+
+(3079,3127)
+¿Justo lo que necesitamos?
+
+(3155,3199)
+Despertar sus instintos...
+
+(3199,3284)
+Es lo que traerá
+
+(3284,3317)
+las apuestas.
+
+(3324,3411)
+¿Qué... quieres decir?
+
+(3436,3472)
+No te preocupes.
+
+(3472,3550)
+Jejejeje...
+
+(3550,3633)
+Va a tener tanto miedo...
+
+(3652,3699)
+¿Tatsuya?
+
+(3702,3742)
+Hyuga.
+
+(3742,3801)
+¿Mm? ¿Hyuga?
+
+(3825,3911)
+Hyuga aún no se ha dado cuenta de nada...
+
+(3918,3976)
+Pero、cuando el instinto de Tatsuya
+
+(3976,4010)
+despierte...
+
+(4019,4102)
+sentirá presión y frustración、
+
+(4110,4173)
+como nunca antes había sentido.
+
+(-1,-1)
+...
+
+(4212,4281)
+Sin embargo、Hyuga es del tipo que
+
+(4281,4344)
+siempre anhela un combate.
+
+(4361,4491)
+Este combate despertará el instinto de un hombre
+
+(4501,4598)
+al estar en clara desventaja ante un gran luchador.
+
+(4610,4682)
+Buen emparejamiento、¿verdad?
+
+(4695,4816)
+Las apuestas caerán solas...
+
+(4918,5065)
+¡Señoras y señores!
+
+(5065,5131)
+¡Todo empezó en la época del mercado negro!
+
+(5131,5173)
+Esta noche、 tenemos otro
+
+(5173,5239)
+emocionante combate que
+
+(5239,5306)
+seguro será recordado
+
+(5306,5361)
+en la larga historia
+
+(5361,5475)
+de Dragon Heat!
+
+(5497,5594)
+¡A LA COLA!
+
+(5594,5661)
+El Dragón Loco de Kamurocho...
+
+(5661,5815)
+Ukyo... ¡Tatsuya!
+
+(5838,5865)
+¡Ahora!
+
+(5865,5915)
+¡El hombre que se enfrentará
+
+(5915,6023)
+al mejor peleador callejero!
+
+(6044,6170)
+¡A LA CABEZA!
+
+(6170,6258)
+El orgullo de Dragon Heat...
+
+(6258,6414)
+¡Hyuga Sho!
+
+(6516,6574)
+Parece que antes del combate
+
+(6574,6631)
+casi se pegan en
+
+(6631,6744)
+un club de hostess!
+
+(6744,6777)
+No hay duda de que
+
+(6777,6856)
+las cosas se van a calentar esta noche!
+
+(6856,6925)
+Estamos a punto
+
+(6925,7063)
+de presenciar historia del combate!
+
+(7063,7125)
+¡Veamos esas cuotas!
+
+(7182,7242)
+¡Increíble!
+
+(7242,7343)
+¡Las apuestas van claramente a favor de Hyuga!
+
+(7343,7401)
+¿Reiremos o lloraremos
+
+(7401,7466)
+al final de este combate...?
+
+(7466,7590)
+¡SOLO DIOS LO SABE!
+
+(7600,7661)
+¡Ríndete、Tatsuya!
+
+(7661,7732)
+¡No le ganarías en 100、000 años!
+
+(7747,7790)
+¡Hyuga!
+
+(7790,7864)
+¡Mata a ese crío! ¡Mátalo!
+
+(7873,7905)
+¡Cállate de una vez!
+
+(7938,7998)
+30 segundos...
+
+(7998,8073)
+Solo necesito 30 segundos...

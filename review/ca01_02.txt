@@ -1,0 +1,647 @@
+(290,361)
+¿Adónde... vas?
+
+(465,524)
+No lo sé...
+
+(524,571)
+Pero...
+
+(571,624)
+No volveré en un tiempo.
+
+(630,712)
+Oye、Tatsuya...
+
+(713,751)
+¿Qué?
+
+(758,823)
+¿Has dejado algo de dinero
+
+(823,869)
+aquí en casa?
+
+(869,885)
+¿Mm?
+
+(900,958)
+Ganas dinero con
+
+(958,1011)
+algo turbio、¿no?
+
+(-1,-1)
+TOMOKI...
+
+(1053,1105)
+Aquí está.
+
+(1105,1136)
+Gracias.
+
+(1166,1228)
+Solo piensas en el dinero...
+
+(1275,1334)
+Tengo que irme lo más lejos
+
+(1334,1386)
+posible de aquí...
+
+(-1,-1)
+TOMOKI...
+
+(1718,1786)
+Ugh...
+
+(1823,1854)
+¡Eh!
+
+(1854,1885)
+Despierta.
+
+(1885,1954)
+¿Q-qué coño...?
+
+(1999,2046)
+A ver qué tenemos...
+
+(2046,2130)
+¿Esta es toda tu agenda?
+
+(2130,2217)
+No tendrás muchos amigos、¿eh?
+
+(2217,2274)
+Pobre chico.
+
+(2274,2327)
+Devuélvemelo...
+
+(2327,2366)
+¿Mande?
+
+(2366,2450)
+¿Esta tal 'Hiroko' es tu chica?
+
+(2469,2515)
+Os mataré a todos...
+
+(2521,2591)
+Nos lo quedamos.
+
+(2710,2784)
+Menudo plan te has montado.
+
+(2784,2851)
+Pensar que usar el nombre del clan Tojo
+
+(2851,2913)
+asustaría a los nuevos
+
+(2913,2988)
+usureros chinos
+
+(2988,3055)
+y te soltarían el dinero.
+
+(3055,3102)
+Desatadlo.
+
+(3188,3230)
+Alto ahí.
+
+(3230,3270)
+Mírate bien...
+
+(3307,3378)
+Pero un crío como tú
+
+(3378,3436)
+será bastante corto de miras...
+
+(3437,3510)
+¿D-de qué estás hablando?
+
+(3516,3586)
+Lo de anoche...
+
+(3586,3668)
+Lo vi todo.
+
+(3668,3752)
+No sé de qué me hablas...
+
+(3755,3846)
+Haciéndoos、mala idea、eh.
+
+(3846,3917)
+Quizá esto te refresque la memoria.
+
+(-1,-1)
+TOMOKI...
+
+(4299,4381)
+Soy Kuki Ryutaro...
+
+(4381,4433)
+el jefe de la familia Kuki.
+
+(4573,4625)
+Toda... muerto
+
+(4625,4693)
+por un crío como tú.
+
+(-1,-1)
+TOMOKI...
+
+(4748,4848)
+Toda era mi mano derecha.
+
+(4859,4936)
+De cara al público era un hombre respetable、
+
+(4936,5031)
+regente del restaurante chino、'Choraku'.
+
+(5031,5106)
+Lo mataste justo en su despacho.
+
+(5126,5203)
+¿Y... y bien?
+
+(5203,5243)
+¿Qué más da?
+
+(5262,5356)
+Vamos a ver、has matado
+
+(5356,5419)
+a un ciudadano ejemplar.
+
+(-1,-1)
+TOMOKI...
+
+(5488,5569)
+Robo y asesinato son delitos graves.
+
+(5569,5647)
+Y con tus antecedentes...
+
+(5647,5757)
+Te caen mínimo 10 años de cárcel...
+
+(5757,5809)
+O mucho más、en el peor caso.
+
+(5809,5943)
+Con los críos de ahora son muy duros,con las penas...
+
+(5943,6024)
+Tu condena podría ser aún peor.
+
+(6024,6092)
+Cadena perpetua、por ejemplo...
+
+(-1,-1)
+TOMOKI...
+
+(6148,6213)
+Y、entregarte a la policía
+
+(6213,6258)
+no me interesa.
+
+(6258,6302)
+No lo parezco、pero soy
+
+(6302,6379)
+un hombre del espectáculo...
+
+(6429,6486)
+¡Si vas a matarme、de una vez!
+
+(6618,6631)
+Ugh...
+
+(6681,6746)
+Piénsalo bien.
+
+(6746,6793)
+Con el vídeo、
+
+(6793,6871)
+y lo que sabemos de ti、
+
+(6871,6964)
+te tenemos en la mano.
+
+(6964,7037)
+Si no te portas bien、
+
+(7037,7159)
+podemos complicarte mucho más la vida.
+
+(7164,7185)
+Ugh...
+
+(7202,7262)
+Tienes una hermana, 'Saeko'、no?
+
+(7262,7313)
+Seguro no querrás
+
+(7313,7363)
+que acabe muerta、¿eh?
+
+(-1,-1)
+TOMOKI...
+
+(7405,7485)
+Te ofrezco una oportunidad.
+
+(7485,7546)
+Una oportunidad de vivir.
+
+(7876,7971)
+En su época de universidad、
+
+(7971,8065)
+Toda dominó Kanto con su karate.
+
+(8065,8171)
+Nadie podía pararlo...
+
+(8171,8239)
+Tienes un encanto salvaje
+
+(8239,8300)
+que no se puede imitar.
+
+(8300,8422)
+Sí... Eres como un dragón desatado...
+
+(8484,8551)
+¿Adónde... me lleváis?
+
+(8551,8622)
+Jejejeje...
+
+(8622,8759)
+Al cielo o al infierno...
+
+(8761,8841)
+Tú decides.
+
+(9029,9134)
+Kamurocho fue un mercado negro tras la guerra.
+
+(9134,9233)
+Los aliados que ocuparon la zona vendieron
+
+(9233,9306)
+este terreno y montaron un cutre
+
+(9306,9394)
+ring de peleas.
+
+(9394,9540)
+Eso fue antes de que nacieras、o yo.
+
+(9552,9585)
+¿Y eso qué?
+
+(9602,9708)
+En aquella época、 el clan Tojo no tenía
+
+(9708,9809)
+mercancía que vender. Aquí ganaba lo que vivía.
+
+(9809,9874)
+Este sitio se ganó
+
+(9874,9943)
+al público al instante.
+
+(-1,-1)
+TOMOKI...
+
+(9978,10043)
+Hombres que querían ser los más fuertes、
+
+(10043,10123)
+o simplemente desahogar su rabia、
+
+(10123,10185)
+podían pelear sin descanso
+
+(10185,10271)
+en aquel ring de mala muerte.
+
+(10271,10345)
+Inspirados por aquello、
+
+(10345,10462)
+montones de hombres subieron al ring.
+
+(10462,10518)
+Todas esas peleas
+
+(10518,10609)
+entre hombres luchando por su orgullo...
+
+(10609,10702)
+Seguro que dio esperanza a la gente
+
+(10702,10760)
+ tras perder la guerra.
+
+(10836,10867)
+Pero...
+
+(10867,10957)
+Ya no vivimos en aquella época.
+
+(11090,11221)
+¡Señoras y señores!
+
+(11225,11304)
+¿Pero qué... es esto?
+
+(11326,11501)
+¡Bienvenidos al Dragon Heat!
+
+(11566,11622)
+Como siempre、
+
+(11622,11679)
+esta noche tenemos un
+
+(11679,11826)
+¡ESPECTÁCULO tremendo para ustedes!
+
+(11863,11958)
+¡A LA CABEZA!
+
+(11958,12171)
+¡El tigre del templo Shaolin: RYUUU BUSHOOO!
+
+(12171,12228)
+¡Viene de ganar 3 combates!
+
+(12228,12294)
+Y ahora, el hombre que se enfrentará
+
+(12294,12390)
+a este tigre volador de Sichuan:
+
+(12417,12509)
+¡A LA CABEZA!
+
+(12509,12579)
+El mejor peleador callejero de Yokohama...
+
+(12579,12695)
+¡TAKERUUU!
+
+(12695,12734)
+Este rebelde también suma 3 victorias
+
+(12734,12809)
+y es una estrella en ascenso
+
+(12809,12872)
+¡en este ring!
+
+(12927,12991)
+Ryu parte como favorito、
+
+(12991,13035)
+pero no se puede ignorar
+
+(13035,13080)
+la brutal técnica de Takeru.
+
+(13080,13207)
+¡Esto promete ser una pelea brutal!
+
+(-1,-1)
+TOMOKI...
+
+(13580,13695)
+¡La precisión del kung fu Shaolin de Ryu
+
+(13695,13782)
+está arrinconando a Takeru!
+
+(13782,13873)
+¿Se acabará el combate tan pronto?
+
+(13968,14051)
+¡Oh、sí! El campeón callejero
+
+(14051,14088)
+ha derribado a Ryu y lo está
+
+(14088,14164)
+¡apaleando sin piedad!
+
+(14290,14378)
+¡Rodillazo de Ryu a la entrepierna!
+
+(14378,14442)
+Claro, las armas no están permitidas、
+
+(14442,14536)
+¡pero golpear las pelotas SÍ SE PUEDE!
+
+(14536,14576)
+Pero、un golpe así
+
+(14576,14641)
+¿no duele más que un arma?
+
+(14673,14752)
+¡Por eso te mataré!
+
+(14946,15005)
+¡Ahí está!
+
+(15005,15064)
+El puño letal de Ryu
+
+(15064,15148)
+¡le ha dado de lleno en la nariz!
+
+(15284,15318)
+¡Menudo ritmo!
+
+(15318,15342)
+El asalto de Ryu está
+
+(15342,15410)
+llevando el combate al clímax!
+
+(15459,15512)
+¿No ha acabado ya?
+
+(15512,15545)
+¿Por qué sigue?
+
+(15560,15638)
+¿Nunca has visto deportes de combate?
+
+(15661,15723)
+Sí、por la tele.
+
+(15735,15853)
+Je... Esto es Dragon Heat.
+
+(15853,15891)
+Esto es muy distinto
+
+(15891,15975)
+de lo que sueles ver.
+
+(15975,16019)
+Calla y mira.
+
+(16019,16086)
+Jejejeje...
+
+(16110,16188)
+No hay TKOs ni paradas de combate.
+
+(16188,16221)
+No hay límite de tiempo.
+
+(16221,16298)
+¡Se gana por cuenta de diez!
+
+(16298,16392)
+¡De eso va Dragon Heat!
+
+(-1,-1)
+TOMOKI...
+
+(-1,-1)
+TOMOKI...
+
+(16802,16900)
+Da igual el estilo que uses...
+
+(16900,16973)
+aquí el espectáculo y la violencia lo son todo.
+
+(16973,17022)
+Con estos dos en el ring、
+
+(17022,17135)
+el público está que trina...
+
+(17135,17206)
+Buscar eso es la filosofía
+
+(17206,17276)
+de Dragon Heat...
+
+(17276,17336)
+Y también mi deber.
+
+(17363,17371)
+Eh...
+
+(17627,17678)
+Qué pesadez...
+
+(17707,17817)
+Es un show donde se pelea en serio...
+
+(17817,17886)
+y un show tiene público...
+
+(17886,17981)
+y el público es insaciable.
+
+(17981,18029)
+La pinta de Takeru
+
+(18029,18108)
+y su carisma no lo hacen popular...
+
+(18108,18152)
+Pero、aunque Ryu gane
+
+(18152,18230)
+con su típico kung fu chino de defenderse、
+
+(18230,18321)
+y su violencia metódica、
+
+(18321,18382)
+el público se va apagando.
+
+(18382,18448)
+Yo siempre ando buscando
+
+(18448,18517)
+peleas más emocionantes...
+
+(18536,18594)
+Alguien con un aura demencial、
+
+(18594,18670)
+un estilo brutal capaz de matar a Toda...
+
+(18670,18732)
+y la crueldad suficiente para
+
+(18732,18821)
+seguir golpeando a quien pide clemencia.
+
+(18821,18919)
+Sí... Llevo tiempo buscando
+
+(18919,18961)
+a un hombre como tú.
+
+(18963,18993)
+¿Quién eres...?
+
+(19021,19096)
+Nos faltan luchadores esta noche、
+
+(19096,19150)
+así que subirás tú al ring.
+
+(19154,19188)
+¡Vete a la mierda!
+
+(19194,19250)
+¡No me hagas repetirlo!
+
+(19250,19321)
+No saldrás de aquí sin
+
+(19321,19357)
+hacer algo por mí.
+
+(19369,19425)
+¿Y si peleo?
+
+(19425,19456)
+¿Qué pasa luego?
+
+(19461,19543)
+Como te dije antes...
+
+(19543,19620)
+Cielo... o infierno...
+
+(19620,19693)
+Tú decides.
+
+(-1,-1)
+TOMOKI...

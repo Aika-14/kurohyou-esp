@@ -1,0 +1,83 @@
+(201,300)
+No puedo huir de la policía
+
+(300,359)
+y del clan Tojo toda mi vida...
+
+(461,503)
+Tengo que hacerlo.
+
+(567,669)
+¡A LA CABEZA!
+
+(669,799)
+¡Esta noche tenemos un debut explosivo!
+
+(808,1003)
+El Dragón Loco de Kamurocho、¡Ukyooo Tatsuyaaa!
+
+(1003,1042)
+¿El Dragón Loco?
+
+(1061,1096)
+Je...
+
+(1096,1164)
+Sigue inventando
+
+(1164,1235)
+nombres de ring、como siempre.
+
+(1247,1335)
+Es bastante bueno、¿no crees?
+
+(1347,1443)
+¡A LA CABEZA!
+
+(1443,1569)
+El monstruo del mundo del karate、¡TOMOKIII!
+
+(1680,1765)
+Golpea como un rayo.
+
+(1765,1882)
+Ya ha mandado a 5 personas al hospital.
+
+(1909,1996)
+En la calle es imbatible、
+
+(1996,2035)
+¿pero llegará a ser la nueva
+
+(2035,2115)
+estrella de Dragon Heat?
+
+(2115,2216)
+¿O manchará TOMOKI el ring
+
+(2216,2304)
+con su sangre?
+
+(2430,2509)
+Las apuestas están
+
+(2509,2597)
+claramente a favor de TOMOKI!
+
+(2616,2643)
+Tsk...
+
+(2643,2727)
+Esto no será ni calentamiento para mí.
+
+(2739,2821)
+No te creas tanto.
+
+(2828,2895)
+Voy a enseñarte
+
+(2895,2951)
+¡qué es pelear de verdad!
+
+(2976,2990)
+¡Pelea!

@@ -1,0 +1,443 @@
+(24,88)
+No voy a... dejarme ganar
+
+(88,161)
+por un crío inmundo
+
+(161,220)
+que no vale nada!
+
+(243,322)
+¿Por qué... te importa tanto
+
+(322,364)
+ganar de una forma concreta?
+
+(384,475)
+Por fin encontré algo...
+
+(475,563)
+Algo que había perdido en el mundo exterior...
+
+(563,600)
+¡Luz!
+
+(600,697)
+¡Dinero、honor y mujeres!
+
+(704,750)
+Aquí... yo
+
+(750,810)
+¡recuperé todo eso!
+
+(814,837)
+¡¿A qué te refieres!?
+
+(842,905)
+¡No es asunto tuyo!
+
+(905,954)
+Voy a ganar
+
+(954,1016)
+este combate como YO quiera!
+
+(1016,1054)
+Esa es la única
+
+(1054,1105)
+forma de aceptar la victoria!
+
+(1105,1168)
+¡¿Qué tiene de malo ganar normalmente!?
+
+(1172,1214)
+¡Cállate!
+
+(1214,1298)
+¿Por qué te importa?
+
+(1298,1365)
+Olvida eso...
+
+(1365,1414)
+¡y ven de una vez!
+
+(1414,1471)
+No te perdonaré si
+
+(1471,1518)
+te contienes!
+
+(1521,1580)
+Haré que te arrepientas...
+
+(1580,1620)
+¡Acabemos con esto!
+
+(1630,1678)
+¡Eso es!
+
+(1678,1721)
+¡Vamos!
+
+(1721,1771)
+¡Ven!
+
+(2633,2677)
+¿Qué le pasa a este?
+
+(2677,2726)
+Está sonriendo.
+
+(2726,2771)
+Me da grima...
+
+(2809,2871)
+Jejeje...
+
+(2871,2936)
+Maravilloso.
+
+(2946,3002)
+Ukyo Tatsuya...
+
+(3014,3169)
+Has superado de lejos mis expectativas.
+
+(3272,3330)
+Estarás de pie en nada de tiempo.
+
+(3370,3408)
+Sí...
+
+(3408,3477)
+Era duro para ser un presumido.
+
+(3488,3523)
+¿Un presumido?
+
+(3541,3594)
+Moriría en segundos si hiciera eso
+
+(3594,3633)
+en la calle.
+
+(3646,3703)
+Ay、por dios...
+
+(3703,3746)
+No has aprendido nada.
+
+(3753,3782)
+¿A qué te refieres?
+
+(3786,3821)
+Como dije...
+
+(3821,3867)
+te falta algo、
+
+(3867,3910)
+así que en este combate-
+
+(3913,3954)
+Sí...
+
+(3954,4020)
+Hyuga es un presumido.
+
+(4022,4053)
+Exacto.
+
+(4053,4106)
+¿Lo ves?
+
+(4106,4151)
+Este chico lo entiende.
+
+(4170,4239)
+Pero、¿cómo crees que estarán las cuotas
+
+(4246,4287)
+cuando pelees la próxima vez?
+
+(4307,4341)
+Pues... todos apostarán
+
+(4341,4407)
+por mí ya que le gané.
+
+(4414,4457)
+No será gran apuesta.
+
+(4479,4566)
+¿Crees que las cuotas te favorecerán?
+
+(4574,4621)
+Eso seguro que no pasará.
+
+(4637,4672)
+¡¿Mm!?
+
+(4672,4721)
+Pero、le gané、¿no?
+
+(4757,4832)
+Sí、le ganaste.
+
+(4842,4962)
+Pero、nadie del público
+
+(4962,5002)
+sintió tu fuerza.
+
+(5028,5060)
+¿Qué significa eso?
+
+(5078,5159)
+Hyuga valoraba ser el más fuerte
+
+(5186,5306)
+de una forma que le satisficiera.
+
+(5328,5409)
+¿El más fuerte de forma satisfactoria?
+
+(5409,5449)
+No lo entiendo.
+
+(5469,5518)
+Es decir...
+
+(5527,5589)
+Perder de forma insatisfactoria
+
+(5589,5680)
+le duele más que cualquier cosa.
+
+(5710,5756)
+Esa es su filosofía.
+
+(5779,5808)
+¿Filosofía?
+
+(5833,5889)
+No basta
+
+(5902,5986)
+con que un fuerte solo busque la victoria.
+
+(5986,6097)
+Debe seguir su filosofía en todo momento.
+
+(6126,6231)
+Solo así la gente siente tu fuerza
+
+(6231,6303)
+y solo así les llegas al corazón.
+
+(6317,6405)
+¿Tú tienes alguna filosofía?
+
+(6433,6524)
+Mi filosofía... es ganar.
+
+(6556,6619)
+Para todo hombre...
+
+(6630,6698)
+llega el día en que pierde.
+
+(6698,6758)
+A ti también te pasará.
+
+(6769,6854)
+¿Cómo reaccionarás
+
+(6854,6895)
+cuando llegue ese día?
+
+(6904,6937)
+Si alguien pierde un combate...
+
+(6937,7008)
+¡se cabrea、obviamente!
+
+(7052,7099)
+Pero、si pierdo、no significa nada...
+
+(7142,7188)
+Te lo dije antes...
+
+(7196,7227)
+A primera vista、
+
+(7236,7306)
+Hyuga parece un presumido
+
+(7315,7369)
+que se relaja al final...
+
+(7400,7433)
+Pero、aun así...
+
+(7442,7510)
+sigue siendo la estrella aquí.
+
+(7526,7579)
+¿Entiendes la razón?
+
+(-1,-1)
+?
+
+(7605,7667)
+Siempre hace combates satisfactorios.
+
+(7695,7778)
+Incluso al perder、emociona al público.
+
+(7801,7922)
+Eso se convierte en energía para su próximo combate.
+
+(7964,8007)
+Tiene esa fuerza...
+
+(8007,8061)
+esa filosofía...
+
+(8075,8119)
+Deberías aprender de eso.
+
+(8129,8177)
+Quizá no es tarde para ti.
+
+(8183,8219)
+¡Cállate!
+
+(8553,8608)
+Oye... viejo.
+
+(8622,8636)
+¿Qué?
+
+(8660,8698)
+Sobre la filosofía...
+
+(8698,8740)
+¿Cómo consigo una?
+
+(8753,8793)
+Quién sabe.
+
+(8801,8887)
+Es distinto en cada uno.
+
+(8887,8975)
+La fuerza no debería compararse entre personas.
+
+(8975,9004)
+La verdadera fuerza solo
+
+(9004,9069)
+nace dentro de uno mismo.
+
+(9069,9111)
+Igualmente...
+
+(9111,9179)
+tus experiencias serán
+
+(9179,9219)
+lo que cree tu filosofía.
+
+(-1,-1)
+?
+
+(9241,9283)
+Para Hyuga...
+
+(9283,9357)
+su filosofía nació
+
+(9357,9417)
+de todas sus experiencias.
+
+(-1,-1)
+?
+
+(9447,9530)
+En fin、que pienses en esto
+
+(9530,9574)
+ya compensa la lesión.
+
+(9756,9784)
+¿Mm?
+
+(9784,9841)
+¿Ya acabó el combate?
+
+(9852,9885)
+Perdona...
+
+(9892,9930)
+Tu novio está un poco
+
+(9936,9979)
+tocado ahora mismo.
+
+(9996,10023)
+¿Mi novio?
+
+(-1,-1)
+?
+
+(10083,10176)
+No es mi novio. Solo somos amigos.
+
+(10176,10264)
+Ya veo... Así que、Hyuga perdió、¿eh?
+
+(10268,10305)
+Eh... Sí.
+
+(10334,10395)
+Mmm... ¿Sonrió?
+
+(10404,10429)
+Eh...
+
+(10439,10491)
+¿Cómo... lo sabías...?
+
+(10513,10604)
+Vaya、así que te reconoció...
+
+(10652,10708)
+Eres todo un personaje.
+
+(10708,10758)
+Pensaba que eras solo un chiquillo
+
+(10758,10793)
+presumiendo de duro.
+
+(10826,10880)
+Deja de llamarme chiquillo.
+
+(10924,11007)
+Pero、no veo la cara
+
+(11007,11061)
+de alguien que ganó...
+
+(11075,11172)
+Aunque Hyuga sonrió al perder...
+
+(11172,11257)
+Me pregunto por qué...
+
+(11270,11294)
+¿chiquillo?

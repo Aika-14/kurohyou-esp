@@ -1,0 +1,35 @@
+(109,169)
+¿Qué tenemos aquí?
+
+(169,211)
+¿Dónde he visto esa cara antes?
+
+(211,281)
+Anda、si es Ukyo Tatsuya.
+
+(313,362)
+¿Quién coño eres?
+
+(372,458)
+No me digas que te has olvidado.
+
+(458,557)
+Eres el gilipollas
+
+(557,619)
+¡que me jodió la rodilla!
+
+(632,706)
+No tengo tiempo. Aparta.
+
+(733,802)
+Me temo que no puedo.
+
+(802,877)
+Mi rodilla está tocada、ya sabes.
+
+(877,978)
+No me resulta tan fácil moverme.
+
+(978,1114)
+Si quieres que me vaya、tendrás que conseguirlo.

@@ -1,0 +1,275 @@
+(24,108)
+Venga、¡hagámoslo!
+
+(108,202)
+¡Yo quiero una pizza de frutas!
+
+(202,271)
+¡TÚ TAMBIÉN!
+
+(271,334)
+¡Es broma!
+
+(447,543)
+Eres luchador、¿no?
+
+(543,592)
+¡Qué poincho!
+
+(592,672)
+Creo que me estoy enamorando...
+
+(-1,-1)
+...
+
+(680,730)
+¿Mm?
+
+(730,806)
+¿Dónde se fue ese espíritu?
+
+(806,900)
+¿Es el club? Este sitio es del clan Tojo.
+
+(900,972)
+Está bajo protección de la yakuza.
+
+(972,1025)
+Es muy seguro.
+
+(1025,1076)
+No te preocupes por timos.
+
+(1081,1157)
+No estoy preocupado.
+
+(1186,1260)
+Tatsuya-chan...
+
+(1260,1383)
+Kuki te está usando、¿no crees?
+
+(-1,-1)
+...
+
+(1427,1464)
+Los de allí se juegan la
+
+(1464,1543)
+vida por dinero y
+
+(1543,1577)
+no acaban haciendo nada
+
+(1577,1660)
+más que pelear para vivir.
+
+(1660,1721)
+Igual que tú、Tatsuya-chan.
+
+(1741,1808)
+¿Qué pasa con los que pierden?
+
+(1815,1839)
+Bueno...
+
+(1839,1934)
+Lo mejor que puede pasar son,las revanchas a veces...
+
+(1934,2022)
+Pero、Kuki y el público son impacientes.
+
+(2022,2144)
+Si te ven inútil entonces...,"¡Adiós!"
+
+(2144,2175)
+Lo que pase después...
+
+(2175,2243)
+Nadie lo sabe...
+
+(2243,2289)
+¡Dímelo ya de una vez!
+
+(2301,2383)
+Mejor que no lo sepas.
+
+(2383,2437)
+¿Tienes miedo de
+
+(2437,2481)
+perder tu próximo combate?
+
+(2494,2533)
+¡No tengo miedo!
+
+(2533,2560)
+Voy a ganar...
+
+(2560,2614)
+¡Y seguiré ganando!
+
+(2614,2660)
+No voy a perder...
+
+(2660,2685)
+¡Con nadie!
+
+(2797,2852)
+El único sitio para mí ahora
+
+(2852,2897)
+es ese ring...
+
+(2989,3021)
+¿Mm?
+
+(3023,3046)
+¡Hyuga!
+
+(3068,3102)
+Un momento.
+
+(3102,3188)
+¿Qué hace un crío aquí?
+
+(3190,3244)
+No es asunto tuyo.
+
+(3257,3348)
+No te creas que eres nadie...
+
+(3348,3439)
+Y no te vengas arriba por ganar
+
+(3439,3489)
+un combate de nada、¿ok?
+
+(3494,3519)
+¡Cállate de una vez!
+
+(3531,3613)
+No lo hagas、Tatsuya-chan...
+
+(3626,3672)
+Madre mía...
+
+(3672,3770)
+¿Quieres pelear en un sitio así?
+
+(3770,3847)
+Vaya, eres un crío de verdad.
+
+(3847,3880)
+Lo peor...
+
+(3906,3944)
+¡Te mataré!
+
+(4016,4073)
+¡Dejaste la mandíbula abierta!
+
+(4131,4143)
+Uh...
+
+(4151,4256)
+¿Estás peleando en serio?
+
+(4355,4398)
+¡Suéltame!
+
+(4401,4452)
+Acabas de librarte de morir.
+
+(4452,4497)
+¡¿Qué has dicho!?
+
+(4497,4547)
+¿Te vas a escapar?
+
+(4548,4613)
+No.
+
+(4613,4649)
+Tendremos nuestro combate
+
+(4649,4704)
+un día en el ring.
+
+(4738,4792)
+¡Podemos pelear donde sea、¿no!?
+
+(4804,4875)
+Quizá para ti...
+
+(4875,4944)
+Para mí no.
+
+(4944,5047)
+Un combate aquí no me dejaría satisfecho.
+
+(5047,5096)
+¿Qué significa 'satisfecho'?
+
+(5096,5127)
+Así que
+
+(5127,5181)
+de verdad te estás escapando、¿eh?
+
+(5310,5377)
+Los críos que solo presumen、
+
+(5377,5417)
+mejor que se vayan a casa.
+
+(5422,5448)
+¡¿Qué?!
+
+(5454,5499)
+Decir que puedes pelear
+
+(5499,5566)
+donde sea prueba que eres un crío.
+
+(5566,5622)
+¡Puedes pelear donde quieras!
+
+(5622,5669)
+Solo hace falta confiar en tu fuerza.
+
+(5669,5713)
+Sí、sí...
+
+(5713,5785)
+Qué bien.
+
+(5785,5847)
+Puedes pelear en cualquier sitio.
+
+(5847,5910)
+¡¿Te estás burlando!?
+
+(5910,5934)
+¿Crees que por ser chica、puedes...?
+
+(5934,5984)
+¡Bájate de la nube!
+
+(5984,6041)
+Están los que tienen clase
+
+(6041,6109)
+y los que no la tienen.
+
+(6125,6190)
+Tú no entiendes la diferencia.
+
+(6209,6242)
+Así que、no vayas creyendo
+
+(6242,6269)
+que lo sabes todo!
+
+(-1,-1)
+...

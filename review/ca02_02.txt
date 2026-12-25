@@ -1,0 +1,485 @@
+(0,70)
+Empezamos...
+
+(70,155)
+¡Es la hora del combate estrella!
+
+(177,281)
+¡Vamos a pasarlo en grande!
+
+(281,306)
+¡Oh...!
+
+(306,385)
+¡No olviden hacer sus apuestas!
+
+(403,501)
+¡A LA CABEZA!
+
+(501,571)
+Genio del jiu-jitsu brasileño:
+
+(571,709)
+¡Ricardo Akira!
+
+(721,790)
+Y el hombre que se enfrentará
+
+(790,856)
+al cambiante estrangulamiento...
+
+(856,931)
+que tumbó a un luchador de Vale Tudo
+
+(931,1027)
+¡es este hombre!
+
+(1060,1165)
+¡A LA COLA!
+
+(1165,1246)
+El orgullo de Dragon Heat...
+
+(1246,1394)
+¡Hyuga Sho!
+
+(1542,1628)
+Tu combate de calentamiento fue típico.
+
+(1628,1682)
+Te voy a enseñar...
+
+(1682,1757)
+qué es la fuerza de verdad.
+
+(1870,1908)
+Ven.
+
+(1913,2002)
+¿Listo para morir?
+
+(2014,2142)
+Te mando al otro lado del planeta.
+
+(2284,2370)
+Ricardo usa una proyección fluida
+
+(2370,2431)
+¡y lo manda al suelo!
+
+(2442,2507)
+¡Estrangulamiento con tijeras al cuerpo!
+
+(2507,2609)
+¡Como cabe esperar del Rey del Estrangulamiento!
+
+(2609,2698)
+¡Las cervicales de Hyuga estarán rugiendo!
+
+(2698,2795)
+¿Ya está el combate decidido!?
+
+(2831,2878)
+Parecía todo palabras...
+
+(2894,2964)
+Es la táctica habitual de Hyuga.
+
+(-1,-1)
+!
+
+(3077,3135)
+¿Esto es todo lo que tienes?
+
+(3137,3158)
+¡¿Qué?!
+
+(3208,3262)
+¡No puede ser...!
+
+(3457,3485)
+¡Ooh!
+
+(3485,3531)
+¡Hyuga se ha soltado del
+
+(3531,3582)
+estrangulamiento
+
+(3582,3650)
+y le ha metido una llave de rodilla!
+
+(3667,3693)
+¿Ya está?
+
+(3704,3732)
+No...
+
+(3732,3812)
+Hyuga jamás ganaría un,combate con un golpe así.
+
+(3812,3870)
+Aunque se vea en apuros...
+
+(3870,3946)
+siempre remata con una gran técnica.
+
+(3963,3999)
+¿Siempre?
+
+(3999,4029)
+¿Por qué lo hace?
+
+(4029,4071)
+Es la filosofía de Hyuga. 
+
+(4089,4138)
+Incluso a un maestro de llaves
+
+(4189,4238)
+parece que no hay salida
+
+(4238,4316)
+de esta llave de rodilla
+
+(4316,4382)
+¡de Hyuga!
+
+(4382,4432)
+¿Qué hará Ricardo!?
+
+(4507,4533)
+¡Ooh!
+
+(4533,4616)
+¡Increíble, Ricardo se ha liberado!
+
+(4629,4710)
+Salió de esa con demasiada facilidad.
+
+(4710,4739)
+Su llave no funciona.
+
+(4746,4796)
+¿Estás viendo el combate?
+
+(4796,4856)
+Los ligamentos de su rodilla están hechos polvo.
+
+(-1,-1)
+!
+
+(4919,4993)
+Vamos...
+
+(5015,5079)
+Si hubiera querido...
+
+(5079,5117)
+podría haber roto
+
+(5117,5169)
+ la rodilla de Ricardo.
+
+(5169,5213)
+Pero Hyuga decidió no hacerlo.
+
+(5239,5254)
+¿Cómo?
+
+(5273,5329)
+Para que Ricardo pudiera
+
+(5329,5366)
+levantarse y enfrentarlo.
+
+(5378,5509)
+Yo... no voy a perder...
+
+(5509,5597)
+Mis hermanitos me esperan en Brasil...
+
+(5597,5717)
+Voy a llevarles el dinero del premio...
+
+(5738,5862)
+¿Ah, sí? Qué pena.
+
+(5862,5937)
+Te mando en el primer avión...
+
+(5966,6050)
+No irás
+
+(6050,6118)
+sentado, eso sí que no...
+
+(6118,6170)
+Irás en camilla.
+
+(6173,6211)
+Ugh...
+
+(6212,6312)
+Perdón、pero no soporto esas
+
+(6312,6382)
+tristes historias de pobreza.
+
+(6382,6429)
+Ahora、¡montemos un show!
+
+(6429,6467)
+¡Pongamos
+
+(6467,6533)
+al público en ebullición!
+
+(6692,6804)
+¡Aghhhhh!
+
+(6851,6915)
+¡Sigue en pie!
+
+(6915,6945)
+Ricardo aguanta
+
+(6945,7010)
+a pura fuerza de voluntad!
+
+(7022,7112)
+Bien. Has aguantado.
+
+(7112,7219)
+¡Como premio acabaré con tu sufrimiento!
+
+(7398,7450)
+¡Se acabó!
+
+(7450,7546)
+¡Hyuga gana con su Sky Knee Crusher!
+
+(7571,7690)
+¡Perfecto! ¡Victoria perfecta!
+
+(7690,7765)
+Hyuga demuestra una vez más
+
+(7765,7885)
+que el título del más fuerte es suyo!
+
+(7901,8006)
+La diferencia de fuerza,y técnica es evidente.
+
+(8006,8055)
+Como dijo el jefe...
+
+(8055,8143)
+No puedes con Hyuga tal y como estás ahora.
+
+(8143,8172)
+Ni de broma.
+
+(8229,8277)
+No me subestimes.
+
+(8277,8304)
+He ganado todos mis
+
+(8304,8373)
+combates en la calle.
+
+(8373,8433)
+No perderé con nadie...
+
+(8433,8460)
+¡Nunca!
+
+(8493,8554)
+Es que no lo entiendes...
+
+(8554,8593)
+Te falta algo.
+
+(-1,-1)
+!
+
+(8856,8895)
+Sato-sensei、no tenía ni idea
+
+(8895,8959)
+de que te gustaban
+
+(8959,9004)
+los combates.
+
+(9023,9063)
+Bueno...
+
+(9063,9133)
+Era un gran fan cuando
+
+(9133,9216)
+Hyuga debutó en las MMA.
+
+(9216,9259)
+Ni me imaginaba que peleara
+
+(9259,9297)
+aquí, en Dragon Heat.
+
+(9323,9366)
+Me honra.
+
+(9517,9555)
+Buen trabajo.
+
+(9691,9747)
+Ten, toma esto.
+
+(9775,9813)
+Muchísimas gracias.
+
+(9870,9942)
+Hemos reunido mujeres de tu agrado.
+
+(9942,10017)
+Pasa un buen rato.
+
+(10099,10132)
+Por cierto...
+
+(10132,10239)
+¿Qué te parece el crío Tatsuya?
+
+(10239,10331)
+Tiene bastante garra.
+
+(10371,10445)
+Es solo un crío que
+
+(10445,10487)
+se dedica a pelear en la calle.
+
+(10487,10564)
+Le ganaría en 30 segundos...
+
+(10564,10666)
+No... En 10.
+
+(10681,10735)
+Menuda seguridad.
+
+(10843,10896)
+Estamos preparando un combate
+
+(10896,11015)
+para ti en Las Vegas dentro de poco.
+
+(11015,11065)
+Sin duda triunfarás con
+
+(11065,11138)
+las mujeres allí también.
+
+(11138,11223)
+Pido que vuelvas a arrasar ante tu rival.
+
+(11250,11305)
+Déjalo en mis manos.
+
+(11305,11388)
+No pienso ceder el título de
+
+(11388,11510)
+'Luchador más Popular de Dragon Heat' a nadie.
+
+(-1,-1)
+!
+
+(11656,11718)
+Eh、Tatsuya-chan.
+
+(11718,11776)
+¿Por qué tan serio?
+
+(11776,11849)
+No vayas a estropear esa carita.
+
+(11869,11925)
+Eres el presentador...
+
+(12055,12123)
+¿Piensas en Hyuga?
+
+(12123,12177)
+No te preocupes por él.
+
+(12177,12221)
+No te tocará pelear con
+
+(12221,12276)
+Hyuga en bastante tiempo!
+
+(12276,12319)
+Así que si te da miedo、es que...
+
+(12319,12400)
+Vale、sin problema!
+
+(12400,12478)
+¡¿Quién tienes miedo?! ¡¿Eh?!
+
+(12485,12582)
+¡Una broma! ¡Era solo una broma!
+
+(12582,12689)
+No te enfades、Tatsuya-chan.
+
+(12699,12737)
+Cuidado...
+
+(12757,12786)
+Oye...
+
+(12786,12843)
+¿Salimos a divertirnos?
+
+(12843,12879)
+Tienes un montón de pasta
+
+(12879,12930)
+por ganar el combate、¿no?
+
+(12930,12962)
+¡Invítame a una noche loca!
+
+(12967,12990)
+¿Mm?
+
+(12990,13020)
+¿Y por qué
+
+(13020,13068)
+te tengo que invitar?
+
+(13070,13141)
+Nada、nada...
+
+(13141,13182)
+En fin、te espero
+
+(13182,13213)
+en el JeweL.
+
+(13235,13321)
+Tsk... Ególatra.
+
+(13321,13435)
+Ni que me gustara salir.
+
+(13435,13556)
+Mm? Aunque ese tío quizá sepa
+
+(13556,13604)
+algo más de este sitio...

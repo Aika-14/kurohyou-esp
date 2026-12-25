@@ -1,0 +1,59 @@
+(29,92)
+Mierda...
+
+(92,171)
+No se te suba a la cabeza.
+
+(171,228)
+Estás acabado、crío.
+
+(238,294)
+¿Eh? ¿A qué te refieres?
+
+(305,395)
+El detective Takenaka, de la sección de menores...
+
+(395,456)
+Te está buscando.
+
+(-1,-1)
+!
+
+(536,570)
+Takenaka...
+
+(696,805)
+Tatsuya! La has liado bien esta vez.
+
+(951,1001)
+Hace 1 año...
+
+(1001,1095)
+Takenaka me encerró en el correccional.
+
+(1095,1124)
+No puede ser...
+
+(1142,1225)
+No sé qué habrás hecho、 pero
+
+(1225,1310)
+gilipollas como tú merecéis
+
+(1310,1399)
+pasaros la vida entre rejas.
+
+(1428,1473)
+¿Será posible...?
+
+(1473,1569)
+¿La policía sabe que maté a Toda?
+
+(1569,1685)
+No... Sigo en libertad condicional.
+
+(1685,1728)
+Seguro es solo que 
+
+(1728,1766)
+no les he avisado...

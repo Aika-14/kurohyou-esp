@@ -1,0 +1,80 @@
+(29,66)
+En tu situación...
+
+(66,136)
+no es inteligente ir por ahí buscando peleas...
+
+(136,212)
+¿Verdad、Tatsuya-kun?
+
+(212,318)
+Además、eso no reporta dinero.
+
+(-1,-1)
+...
+
+(348,416)
+He oído que te dieron una paliza...
+
+(416,472)
+que no tuviste opción...
+
+(-1,-1)
+...
+
+(557,694)
+Tu rival mañana será...
+
+(694,733)
+Hyuga.
+
+(-1,-1)
+...
+
+(779,842)
+No era lo que había planeado...
+
+(842,903)
+Pero vas a tener que asumir
+
+(903,944)
+la responsabilidad de tus actos.
+
+(-1,-1)
+...
+
+(964,1001)
+Bueno...
+
+(1001,1079)
+Quizá fue un error de cálculo mío.
+
+(1079,1152)
+Si es así...
+
+(1152,1250)
+debo corregirlo de inmediato.
+
+(1284,1314)
+Después de eso...
+
+(1314,1372)
+Te digo ya de ahora que
+
+(1372,1423)
+es imposible que escapes.
+
+(1423,1484)
+Si intentas huir...
+
+(1484,1530)
+¡Cállate!
+
+(1530,1568)
+¡Lo pillo!
+
+(1568,1598)
+Mierda...
+
+(1618,1702)
+No subestimes el poder del clan Tojo.

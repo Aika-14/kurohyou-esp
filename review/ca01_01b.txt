@@ -1,0 +1,191 @@
+(19,63)
+¡Te lo suplico...!
+
+(63,111)
+Dame un poco más de tiempo...
+
+(136,232)
+No deberías pedir prestado...
+
+(232,274)
+...lo que no puedes devolver.
+
+(282,357)
+¡Puedo、lo juro!
+
+(357,395)
+3 días...
+
+(395,484)
+No... Solo 2 días más...
+
+(576,692)
+Mentir es aún peor que no pagar,tus deudas.
+
+(708,754)
+Tranquilo, no pasa nada.
+
+(754,819)
+Si vendes un riñón...
+
+(819,901)
+...devuelves los 5 millones al momento.
+
+(997,1057)
+Este negocio es todavía
+
+(1057,1117)
+peor que mentir o no pagar.
+
+(1433,1466)
+¿Quién te dio permiso
+
+(1466,1515)
+para prestar aquí?
+
+(1537,1622)
+¿Eh? ¿Los chinos?
+
+(1659,1701)
+¿Quién coño eres?
+
+(1728,1820)
+Soy Kudo, del clan Tojo.
+
+(1820,1946)
+Esto no es Shanghái、es tierra del clan Tojo.
+
+(1946,2002)
+¿Crees que vais a libraros
+
+(2002,2061)
+operando por aquí?
+
+(-1,-1)
+¡Ugh!
+
+(2123,2193)
+Voy a informar de esto a mi jefe.
+
+(2193,2223)
+¿Sabes qué significa?
+
+(2372,2419)
+¿Cómo has dicho que te llamas?
+
+(2433,2461)
+¿Mande?
+
+(2461,2532)
+¿Estás sordo?
+
+(2532,2577)
+Soy del clan Tojo...
+
+(2583,2623)
+Yo soy...
+
+(2623,2701)
+Toda、de la familia Kuki...
+
+(2701,2738)
+...filial del clan Tojo.
+
+(3064,3103)
+Pobre idiota...
+
+(3103,3162)
+No vas a ir a ninguna parte.
+
+(3162,3220)
+¿Crees que puedes usar así
+
+(3220,3264)
+el nombre del clan Tojo?
+
+(3299,3379)
+...Supongo que no me queda otra.
+
+(3407,3489)
+Se acabó tu suerte!
+
+(3558,3587)
+¡Estás muerto!
+
+(-1,-1)
+¡Ugh!
+
+(4181,4220)
+Tú...
+
+(4254,4277)
+Ven aquí.
+
+(4284,4345)
+Tienes agallas、crío.
+
+(4396,4414)
+Pero...
+
+(4613,4658)
+Te has metido con el que no debías.
+
+(4739,4798)
+Mierda...
+
+(4798,4865)
+Estás muy revolucionado.
+
+(4899,4955)
+¿Mm? ¿Y esto qué es?
+
+(5074,5141)
+Maldito crío、eh...!
+
+(5149,5175)
+¡Ngh!
+
+(5353,5452)
+Dame el dinero、viejo.
+
+(5492,5551)
+¡Vete a la mierda!
+
+(5773,5860)
+¿Un cuchillo contra un crío、viejo?
+
+(5860,5891)
+No tientes
+
+(5910,6000)
+suerte!
+
+(6000,6064)
+¿Crees que puedes
+
+(6064,6130)
+tomar por culo al clan Tojo...
+
+(6130,6197)
+...a la yakuza... y salirte con la tuya?
+
+(6855,6900)
+¿Y qué pasa si lo hago?
+
+(6936,7015)
+No sois más que escoria...
+
+(7033,7108)
+¡E-espera! ¡Espera!
+
+(7108,7176)
+¡Y tú me cansas más que nadie!
+
+(7996,8024)
+No puede ser...
+
+(8132,8167)
+Está muerto...
+
+(8220,8263)
+¿En serio?

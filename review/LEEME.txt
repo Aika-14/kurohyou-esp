@@ -1,0 +1,26 @@
+# Carpeta de corrección de traducciones
+
+Un archivo por escena. Cada línea traducida aparece como:
+
+  (timestamp_inicio,timestamp_fin)
+  Texto en español
+
+## Cómo corregir
+
+1. Edita el texto bajo cada clave (t1,t2). NO cambies la clave.
+2. Haz commit y push (o avísame si prefieres que lo haga yo).
+
+## Reglas que valida el importador
+
+- Longitud máxima por segmento (separado por 、): EN + 15 bytes
+- Tope absoluto: 59 bytes visibles por segmento
+- Mismo número de separadores 、 que el original inglés
+- Sin latinismos (celular, chamarra, platicar, prepa, qué padre, güey...)
+
+Si una corrección viola una regla, NO se aplica y se lista con el error.
+
+## Aplicar
+
+  python3 tools/import_review.py            # valida + escribe subtitles.json
+  python3 tools/import_review.py --dry-run  # solo comprueba
+  python3 tools/export_review.py            # regenera estos archivos desde el JSON
