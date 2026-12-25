@@ -22,7 +22,8 @@ def count_fmt(s):
     nl = s.count('\n')
     return ph, icons, fx, sep, nl
 
-def validate_entry(en, es, ctx=''):
+def validate_entry(en, es, ctx='', mode='csv'):
+    # mode 'csv': longitud en bytes UTF-8 (subtítulos). mode 'utf16': en chars (globals).
     errs = []
     if es is None or es == '':
         return ['vacío' + ctx]
@@ -33,13 +34,14 @@ def validate_entry(en, es, ctx=''):
     if a[2] != b[2]: errs.append(f'{ctx} fx {a[2]}→{b[2]}')
     if a[3] != b[3]: errs.append(f'{ctx} separadores 、 {a[3]}→{b[3]}')
     if a[4] != b[4]: errs.append(f'{ctx} saltos \\n {a[4]}→{b[4]}')
-    # longitud por segmento (líneas \n o 、)
+    # longitud por segmento (líneas \n o 、) — en BYTES UTF-8 (como el motor CSV)
     en_segs = re.split(r'\n|、', en)
     es_segs = re.split(r'\n|、', es)
     if len(es_segs) == len(en_segs):
         for i, (e1, e2) in enumerate(zip(en_segs, es_segs)):
-            if len(VIS(e2)) > len(VIS(e1)):
-                errs.append(f'{ctx} línea {i} demasiado larga: {len(VIS(e1))}→{len(VIS(e2))}')
+            _len = (lambda s: len(VIS(s).encode('utf-8'))) if mode == 'csv' else (lambda s: len(VIS(s)))
+            if _len(e2) > _len(e1):
+                errs.append(f'{ctx} línea {i} demasiado larga: {_len(e1)}→{_len(e2)}')
     else:
         # nº de segmentos ya validado arriba; fallback: total
         if len(VIS(es)) > len(VIS(en)):

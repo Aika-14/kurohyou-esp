@@ -69,6 +69,8 @@ def patch_csv(raw, lines_es):
         out_lines.append(line)
     ok = fail = 0
     for key, es in lines_es:
+        if es is None:
+            continue  # aún sin traducir
         if key not in idx:
             fail += 1
             continue
