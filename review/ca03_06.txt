@@ -1,0 +1,323 @@
+(11,156)
+¡Señoras y señores!
+
+(156,209)
+¿Habéis venido todos
+
+(209,270)
+a ver el combate de esta noche?
+
+(270,341)
+¡Vale! Es hora de
+
+(341,402)
+disfrutar del
+
+(402,494)
+¡el plato fuerte!
+
+(670,701)
+No puede ser!
+
+(701,725)
+Yuki...
+
+(-1,-1)
+¡?!
+
+(1022,1052)
+Así que...
+
+(1052,1101)
+¿Yuki era tu profesor?
+
+(-1,-1)
+¡?!
+
+(1200,1243)
+Estás...
+
+(1243,1333)
+siempre mirando tus propios puños...
+
+(1333,1369)
+Así que、no puedes ver
+
+(1369,1395)
+la verdadera cara de tu rival.
+
+(1420,1450)
+¿Qué quieres decir?
+
+(1461,1523)
+Taizan-sensei me dijo que
+
+(1523,1630)
+examinó el estado de Yuki.
+
+(1630,1696)
+No tenía ni rastro de
+
+(1696,1751)
+fracturas en el cuerpo.
+
+(1751,1819)
+Eso es rarísimo entre los que
+
+(1819,1860)
+pasan por Dragon Heat.
+
+(-1,-1)
+¡?!
+
+(2024,2092)
+Pero... eso es imposible...
+
+(2129,2201)
+¿Te sorprende que esté bien
+
+(2201,2262)
+tras la paliza de un alumno?
+
+(2262,2346)
+Seguro que supo proteger las zonas vitales.
+
+(2390,2475)
+¿Será que...
+
+(2475,2505)
+se hacía el débil...?
+
+(2541,2603)
+Taizan-sensei me contó
+
+(2603,2694)
+que de estudiante fue
+
+(2694,2774)
+cinturón negro de karate y aikido.
+
+(2774,2826)
+No es que no sepa pelear.
+
+(-1,-1)
+¡?!
+
+(2910,2955)
+¿Qué pasa?
+
+(2955,2995)
+¿Te estás asustando?
+
+(3013,3059)
+¡Cállate!
+
+(3059,3127)
+Que se joda...
+
+(3127,3207)
+Me hizo la vida imposible...
+
+(3207,3268)
+Que venga.
+
+(3268,3328)
+Le romperé el culo sin dudarlo.
+
+(3380,3467)
+Dónde acabará este duelo、
+
+(3467,3555)
+¡nadie lo sabe!
+
+(3555,3664)
+¡A LA COLA!
+
+(3664,3723)
+Un hombre que lesionaba alumnos
+
+(3723,3780)
+con castigos físicos
+
+(3780,3884)
+y fue expulsado del mundo de la enseñanza!
+
+(3884,3945)
+El antiguo profesor violento...
+
+(3948,4003)
+¿Profesor violento?
+
+(4003,4104)
+Es su debut en Dragon Heat...
+
+(4104,4249)
+¡Yuki Masumi!
+
+(4435,4476)
+Una vez noqueó a un alumno
+
+(4476,4553)
+de una bofetada、
+
+(4553,4619)
+y esta noche busca reformar a su
+
+(4619,4694)
+¡rival a puñetazos!
+
+(4732,4793)
+Jejejeje...
+
+(4793,4837)
+¿Qué te parece?
+
+(4837,4900)
+¡Menudo emparejamiento、¿no?!
+
+(-1,-1)
+¡?!
+
+(4908,5020)
+Tú guardas mucho rencor a ese profesor.
+
+(5020,5107)
+Por su culpa acabaste en
+
+(5107,5184)
+el correccional、¿no?
+
+(5184,5265)
+Pero su rencor es distinto...
+
+(5265,5377)
+Sin defenderse nunca、ese profesor
+
+(5377,5446)
+soportó palizas de críos año tras año...
+
+(5446,5513)
+Tras años de rabia contenida
+
+(5513,5558)
+le toca
+
+(5558,5656)
+¡soltarlo todo de golpe!
+
+(5656,5753)
+Sube a ese ring y siente ese miedo.
+
+(5763,5850)
+¿Cómo eliges a un rival así?
+
+(5861,5907)
+Ya te lo dije...
+
+(5907,5997)
+Yo soy un hombre del espectáculo.
+
+(5997,6104)
+Este tipo es 5.º dan de karate y aikido.
+
+(6104,6219)
+Su técnica y experiencia van
+
+(6219,6301)
+muy por encima de los dos anteriores.
+
+(6301,6335)
+Así que、Tatsuya...
+
+(6335,6387)
+¿qué vas a hacer?
+
+(6391,6439)
+¡Lo mato!
+
+(6463,6505)
+Su rival...
+
+(6505,6601)
+Un hombre que no necesita presentación.
+
+(6601,6695)
+El hombre que tumbó a Hyuga Sho...
+
+(6695,6795)
+¡A LA CABEZA!
+
+(6795,6859)
+El Dragón Loco de Kamurocho:
+
+(6859,7010)
+¡Ukyo Tatsuya!
+
+(7010,7093)
+¿Derrotará al profesor violento
+
+(7093,7125)
+y se convertirá en la
+
+(7125,7230)
+nueva estrella de Dragon Heat!?
+
+(7241,7329)
+¡Vamos a ver esas cuotas!
+
+(7359,7381)
+¡Ooh!
+
+(7381,7475)
+Como era de esperar、¡Tatsuya es el favorito!
+
+(7475,7565)
+¡Pero vosotros ya lo sabíais!
+
+(7565,7621)
+¿Cuántas veces hemos visto
+
+(7621,7678)
+ya una sorpresa?
+
+(7678,7709)
+¡Constantemente!
+
+(7709,7808)
+¿Quién quedará en pie?
+
+(7808,7895)
+¡SOLO DIOS LO SABE!
+
+(7911,7984)
+¿Por qué no te defendiste nunca?
+
+(7984,8036)
+Sabiendo karate y aikido, además.
+
+(8062,8141)
+Un crío estúpido como tú no lo entendería.
+
+(8164,8241)
+Supongo que simplemente
+
+(8241,8279)
+no querías que te echaran...
+
+(8279,8338)
+Eres un profesor de mierda.
+
+(8384,8439)
+Parece que el correccional
+
+(8439,8552)
+no te enderezó nada.
+
+(8552,8652)
+Voy a ajustar...
+
+(8652,8698)
+esa actitud tuya...
+
+(8736,8779)
+¡a puñetazos!

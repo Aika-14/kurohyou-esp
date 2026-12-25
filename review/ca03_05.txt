@@ -1,0 +1,35 @@
+(147,184)
+De parte del jefe.
+
+(200,244)
+¿Yuki...?
+
+(244,290)
+¿Yuki......?
+
+(290,335)
+¿Estoy peleando... con una chica?
+
+(345,441)
+Je... Las chicas no pueden pelear en Dragon Heat.
+
+(552,639)
+¡Ay... Ahhh...!
+
+(652,712)
+¿Qué ha sido eso?
+
+(712,749)
+No te he oído.
+
+(750,870)
+Sensei... Yuki-sensei...
+
+(870,953)
+¡Lo... sentimos mucho!
+
+(962,1037)
+Así que SÍ sabéis tener modales...
+
+(1037,1118)
+Deberíais haberlo hecho desde el principio.
