@@ -1,0 +1,44 @@
+(81,136)
+Esto está justo al lado del Choraku...
+
+(179,210)
+¡¿Toda!?
+
+(210,258)
+Pensaba que estaba muerto...
+
+(258,317)
+¿No lo maté yo?
+
+(354,388)
+¡Eh!
+
+(388,436)
+¿Por qué huiste de mí?
+
+(459,520)
+¿Qué haces en un sitio así?
+
+(541,564)
+¡Mierda!
+
+(632,660)
+¡Ukyo!
+
+(693,741)
+¡Maldita sea!
+
+(741,780)
+Se acabó...
+
+(837,862)
+¡Sube!
+
+(1007,1064)
+¡Justo a tiempo!
+
+(1064,1142)
+¡Parece que esta vez te he salvado yo!
+
+(1165,1182)
+¡Tenma!

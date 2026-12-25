@@ -1,0 +1,668 @@
+(680,714)
+Oye...
+
+(714,780)
+¿De verdad lo hiciste?
+
+(790,811)
+¿Hacer qué?
+
+(862,952)
+Te pregunto si
+
+(952,999)
+de verdad le hiciste
+
+(999,1036)
+¡eso a Tsuneo!
+
+(1046,1067)
+No fui yo.
+
+(1086,1120)
+¡¿Qué!?
+
+(1122,1159)
+Pero...
+
+(1159,1220)
+Aunque no tuviera nada
+
+(1220,1305)
+que ver con la lesión de columna...
+
+(1305,1381)
+Le di una paliza igualmente.
+
+(1381,1412)
+Eso sí es cierto.
+
+(1417,1470)
+¡¿Qué!?
+
+(1470,1512)
+¿Qué intentas decir?
+
+(1513,1602)
+No tengo ni idea de cómo se hirió Tsuneo.
+
+(1609,1704)
+¿N-no lo sabes!?
+
+(2267,2322)
+No se rinden...
+
+(2322,2363)
+¿Quién es?
+
+(2402,2455)
+Policía de Kamurocho.
+
+(2495,2566)
+Llamo por la lesión de su hijo.
+
+(2588,2677)
+Hace un momento、hubo,un incidente　en Kamurocho.
+
+(2677,2741)
+Hemos detenido al chico responsable.
+
+(2741,2793)
+Pero resulta
+
+(2793,2828)
+que el culpable
+
+(2828,2907)
+también estuvo en el suceso de su hijo
+
+(2907,2943)
+según el testimonio de la víctima.
+
+(2953,2966)
+¿Mm?
+
+(2966,3014)
+¿Quién... era el culpable?
+
+(3019,3067)
+Se llama...
+
+(3067,3094)
+Sugiyama.
+
+(3094,3123)
+¿Sugiyama...?
+
+(3126,3190)
+Sí. Sugiyama Osamu.
+
+(3190,3257)
+Era del mismo club que Tsuneo.
+
+(3257,3310)
+¿Mm? ¿Del club?
+
+(3310,3345)
+¡¿ESE Osamu!?
+
+(3474,3495)
+¿Por qué lo hizo?
+
+(3512,3543)
+Si tuviera que adivinar...
+
+(3543,3602)
+Parece que guardaba rencor.
+
+(3602,3696)
+Al parecer pasó un calvario,en el club.
+
+(3696,3823)
+En especial、parecía tener,rencor a alguien llamado 'Ukyo'.
+
+(4281,4326)
+Le daré más detalles luego.
+
+(4403,4422)
+Oye.
+
+(4430,4454)
+¿Qué?
+
+(4478,4552)
+Te lo pregunto otra vez...
+
+(4552,4656)
+¿Le hiciste eso a Tsuneo?
+
+(-1,-1)
+Tsk...
+
+(4709,4776)
+Ni yo estoy seguro...
+
+(4776,4815)
+Al final、
+
+(4815,4893)
+no intentaste rematarme,con un golpe final.
+
+(4893,5005)
+No parecías el tipo que rompe
+
+(5005,5070)
+el cuello de alguien que no puede defenderse.
+
+(-1,-1)
+Tsk...
+
+(5236,5259)
+¿El hospital?
+
+(5300,5330)
+¿Sí?
+
+(5350,5402)
+¿Papá? ¡¿Eres tú!?
+
+(5414,5456)
+Esa voz... ¡Es Tsuneo!
+
+(5465,5490)
+¡Papá!
+
+(5490,5538)
+¿Cómo fue tu pelea con Tatsuya!?
+
+(5546,5600)
+¿Sabía que peleabas conmigo?
+
+(5603,5662)
+Papá、¿qué ha pasado?
+
+(5662,5729)
+¿Está Tatsuya ahí?
+
+(5823,5887)
+Soy Tatsuya.
+
+(5900,5944)
+Ya veo.
+
+(5944,6004)
+Así que papá perdió...
+
+(6004,6058)
+Qué alivio. Gracias.
+
+(6058,6080)
+¿Un alivio?
+
+(6090,6208)
+Ahora mi padre lo entenderá seguro.
+
+(6336,6379)
+Oiga...
+
+(6379,6433)
+¿T-Tsuneo?
+
+(6469,6508)
+¡¿Qué!?
+
+(-1,-1)
+Tsk...
+
+(6548,6627)
+Yo... lo entiendo.
+
+(6627,6671)
+Sí...
+
+(6671,6721)
+Tienes razón...
+
+(6800,6858)
+Tsuneo...
+
+(6858,7018)
+Ha vuelto a andar por primera vez...
+
+(7028,7050)
+Qué bueno.
+
+(7130,7232)
+Mi rencor quizá era injustificado.
+
+(7232,7283)
+Cerré los ojos a la verdad...
+
+(7283,7396)
+Solo buscaba desahogar mi rabia...
+
+(7400,7458)
+Pero、es cierto que le di una paliza...
+
+(7468,7520)
+No、Tsuneo...
+
+(7520,7599)
+nunca te guardó rencor.
+
+(7599,7670)
+Al contrario、no paraba de decirme
+
+(7670,7713)
+que no debía
+
+(7713,7790)
+guardarte rencor.
+
+(-1,-1)
+Tsk...
+
+(7810,7898)
+Pero mi rabia siguió ahí.
+
+(7898,8036)
+Nunca creí lo que me decía Tsuneo.
+
+(8036,8132)
+Como fuera、tenía que darte una lección...
+
+(-1,-1)
+Tsk...
+
+(8144,8209)
+Tsuneo fue quien me sugirió
+
+(8209,8255)
+participar en Dragon Heat.
+
+(8261,8274)
+¿Mm?
+
+(8275,8330)
+El día que Tsuneo me dijo
+
+(8330,8379)
+que tú aparecías
+
+(8379,8433)
+en Dragon Heat...
+
+(8548,8601)
+Maldito crío...
+
+(8601,8675)
+Haciéndose el artista marcial...
+
+(8698,8731)
+Papá...
+
+(8739,8771)
+¿Qué pasa?
+
+(8777,8820)
+Papá...
+
+(8820,8919)
+Pelea con Tatsuya en Dragon Heat.
+
+(8923,8988)
+¿E-en serio?
+
+(8988,9047)
+¿Quieres que te vengue?
+
+(9052,9109)
+No.
+
+(9109,9163)
+Quiero que conozcas a Tatsuya.
+
+(9168,9238)
+¿Q-qué significa eso?
+
+(9241,9312)
+Cuando pelees con él、lo entenderás.
+
+(9312,9412)
+Perderás. Te lo garantizo.
+
+(9413,9462)
+¿P-por qué?
+
+(9469,9551)
+Papá... Siempre dices...
+
+(9551,9617)
+Que pelear por un
+
+(9617,9673)
+rencor o por venganza...
+
+(9673,9715)
+No tiene sentido.
+
+(9722,9752)
+...
+
+(9753,9904)
+Ese día、yo quería vengarme de Tatsuya.
+
+(9904,9975)
+Yo、sin justificación、me llené de rencor porque
+
+(9975,10046)
+creía que tu karate estaba en entredicho.
+
+(10046,10143)
+Pensándolo ahora...
+
+(10143,10202)
+Fui un idiota.
+
+(10203,10252)
+Pero、Tsuneo...
+
+(10260,10349)
+Yo fui quien animó a Tatsuya
+
+(10349,10415)
+a pelear contra mí.
+
+(10415,10509)
+Pero tú sigues sin convencerte、papi.
+
+(10647,10728)
+Siento un gran cariño por el karate.
+
+(10728,10808)
+Tras pelear contigo、lo he entendido.
+
+(10808,10875)
+Eres fuerte.
+
+(10875,10977)
+Como acaba de decir Tsuneo...
+
+(10977,11040)
+Ese fue un combate...
+
+(11040,11132)
+Pero、un combate limpio entre dos hombres.
+
+(11138,11166)
+¿Eso dijo Tsuneo?
+
+(11187,11267)
+Soy un padre cobarde...
+
+(11267,11357)
+Entrometiéndome en una pelea de niños...
+
+(-1,-1)
+Tsk...
+
+(11561,11603)
+Tsuneo...
+
+(11603,11692)
+Tiene un padre que pelea por él...
+
+(11692,11768)
+y amigos que se preocupan.
+
+(11768,11798)
+Y sin embargo、yo...
+
+(11833,11882)
+¿Estás bien?
+
+(11888,11920)
+Más o menos...
+
+(11920,11990)
+¡Ay!
+
+(11998,12055)
+¡Tranquilo!
+
+(12101,12137)
+Fujimoto-san...
+
+(12137,12218)
+Tenía tres costillas rotas.
+
+(12218,12308)
+Aun así、siguió peleando.
+
+(12308,12339)
+Es duro.
+
+(12366,12382)
+Sí.
+
+(12393,12457)
+Con un padre así a su lado、
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(12823,12867)
+cuando te preguntó por ello?
+
+(12900,12931)
+No pude decirlo.
+
+(12946,12963)
+¿Por qué no?
+
+(12983,13022)
+Si hubiera
+
+(13022,13087)
+ignorado a Tsuneo entonces...
+
+(13087,13172)
+quizá esto no habría pasado.
+
+(13172,13205)
+No puedo evitar pensarlo.
+
+(13234,13275)
+Eso es cierto.
+
+(13282,13302)
+¿Qué?
+
+(13317,13384)
+Es muy importante asumir
+
+(13384,13431)
+la responsabilidad en una pelea.
+
+(13444,13501)
+¿Responsabilidad?
+
+(13507,13600)
+Hay tantas razones para pelear,como estrellas en el cielo.
+
+(13600,13656)
+Por orgullo...
+
+(13656,13692)
+Por una persona...
+
+(13692,13738)
+Por dinero...
+
+(13738,13793)
+Cada uno tiene sus motivos.
+
+(-1,-1)
+Tsk...
+
+(13833,13916)
+Pero el resultado de una pelea
+
+(13916,14004)
+trae algo imprevisto.,Además de la victoria o derrota.
+
+(14011,14034)
+Un resultado...
+
+(14039,14096)
+Sea lo que sea、
+
+(14096,14202)
+el resultado de una pelea es responsabilidad tuya.
+
+(14202,14368)
+Si la pelea no sale como querías、
+
+(14368,14411)
+poner excusas es como huir.
+
+(-1,-1)
+Tsk...
+
+(14476,14538)
+A tu manera、
+
+(14538,14633)
+sentiste esa responsabilidad.
+
+(14633,14671)
+Por eso no pudiste
+
+(14671,14725)
+decirle a su padre que no fuiste tú.
+
+(-1,-1)
+Tsk...
+
+(14761,14806)
+Pero...
+
+(14806,14928)
+Has aceptado que es,un resultado que causaste tú.
+
+(14928,15030)
+Esa actitud le llegó a él、,justo al final.
+
+(-1,-1)
+Tsk...
+
+(15096,15166)
+Ese Tsuneo、es un buen chico.
+
+(15166,15250)
+Entiende lo que es la responsabilidad.
+
+(-1,-1)
+Tsk...
+
+(15308,15372)
+Para llamarse hombre、
+
+(15372,15417)
+hay que cargar con
+
+(15417,15491)
+la responsabilidad de los propios actos.
+
+(-1,-1)
+Tsk...
+
+(15578,15609)
+Duele、¿verdad?
+
+(15609,15661)
+Déjame ver la espalda.
+
+(15750,15785)
+¡Mierda!
+
+(15785,15822)
+¡'Papá'、vamos!
+
+(15941,15994)
+Él no es ningún padre.
+
+(15994,16041)
+Ni siquiera tengo
+
+(16041,16076)
+recuerdos de mi madre.
+
+(16152,16215)
+Me dejaron con unos parientes...
+
+(16215,16249)
+No tenía sitio donde encajar...
+
+(16313,16390)
+Sin padres... Sin dinero...
+
+(16390,16447)
+Solo podía contar conmigo.
+
+(16447,16503)
+He llegado hasta aquí
+
+(16503,16567)
+con mi propia fuerza!
+
+(16567,16648)
+¿Responsabilidad? ¿Comprensión?
+
+(16648,16696)
+¡Son solo palabras bonitas!
+
+(16696,16723)
+Déjame en paz...
+
+(16893,16932)
+Tsuneo...
+
+(16932,16996)
+Ha vuelto a andar
+
+(16996,17120)
+por primera vez...
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(-1,-1)
+Tsk...
+
+(17233,17296)
+Para llamarse hombre、
+
+(17296,17341)
+hay que cargar con
+
+(17341,17415)
+la responsabilidad de los propios actos.
+
+(-1,-1)
+Tsk...
