@@ -1,0 +1,101 @@
+(121,165)
+¿Cómo podéis llevar
+
+(165,240)
+el pin del clan Tojo si
+
+(240,292)
+¡no podéis ni con un crío!?
+
+(311,368)
+Aun así...
+
+(368,474)
+Parece que Kuki no es tan imbécil.
+
+(474,555)
+Me ilusiona tu combate
+
+(555,595)
+con nuestro Makabe.
+
+(600,638)
+¿'Nuestro'?
+
+(638,668)
+¿Está con vosotros?
+
+(670,716)
+Así es.
+
+(716,780)
+Está con nosotros.
+
+(780,885)
+Es una bestia que no se puede domar.
+
+(885,922)
+Hermano...
+
+(922,982)
+Sin acritud si mueres.
+
+(983,1036)
+Da igual.
+
+(1036,1068)
+No pienso perder
+
+(1068,1139)
+con nadie.
+
+(1139,1183)
+Hasta que gane 10 combates seguidos.
+
+(1190,1229)
+¡¿10 combates!?
+
+(1236,1276)
+¡Jajaja!
+
+(1279,1324)
+¿Qué te ríe?
+
+(1347,1422)
+¡Jajaja!
+
+(1422,1531)
+Perdona、discúlpame.
+
+(1531,1608)
+Por fuerte que seas、
+
+(1608,1686)
+es imposible ganar 10 seguidos.
+
+(1686,1727)
+Totalmente imposible.
+
+(1851,1880)
+¿A qué te refieres?
+
+(1907,1995)
+Parece que no tienes ni idea...
+
+(1995,2075)
+Kuki es un hombre culpable.
+
+(2075,2111)
+Si quieres saberlo
+
+(2111,2205)
+pregunta en el 'Río de Sai'.
+
+(2205,2262)
+Aunque...
+
+(2262,2332)
+quizá sea mejor no saberlo.
+
+(2411,2487)
+¿Totalmente imposible? ¿Qué habrá querido decir?

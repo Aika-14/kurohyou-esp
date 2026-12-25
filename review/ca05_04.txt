@@ -1,0 +1,62 @@
+(145,196)
+¿Qué significa esto?
+
+(196,309)
+El local estaba abierto hace unas horas...
+
+(309,342)
+Entonces Toda de verdad está...
+
+(381,494)
+¿Eres el crío ese de 'Ukyo Tatsuya'?
+
+(506,529)
+¿Quién eres?
+
+(572,657)
+Soy Nioka Kozo.
+
+(798,838)
+Hermano、
+
+(838,884)
+¿tienes un minuto?
+
+(891,920)
+¿Qué quieres?
+
+(930,990)
+Relájate.
+
+(990,1076)
+Sé perfectamente lo de Kuki.
+
+(1234,1294)
+Si quieres algo、escúpelo ya.
+
+(1327,1404)
+Parece que ganar 4 combates en
+
+(1404,1470)
+Dragon Heat te ha subido a la cabeza.
+
+(1476,1545)
+¿Mm? ¿A ti qué te importa?
+
+(1546,1599)
+Chicos...
+
+(1599,1655)
+adle una lección.
+
+(1680,1695)
+Tsk...
+
+(1745,1781)
+Es una buena oportunidad
+
+(1781,1833)
+para probar cómo voy con esta lesión.
+
+(1833,1859)
+Vamos a verlo.

@@ -1,0 +1,536 @@
+(208,235)
+Este no es
+
+(235,301)
+sitio para críos、
+
+(301,341)
+Ukyo Tatsuya-kun.
+
+(356,396)
+¿Cómo sabes mi nombre?
+
+(422,510)
+Expulsado del Insti Kamuro Este.
+
+(510,557)
+Hermana mayor llamada Saeko、
+
+(557,634)
+hostess.
+
+(634,728)
+Eres una celebrity aquí en Kamurocho.
+
+(739,805)
+Toda la información
+
+(805,847)
+de esta ciudad
+
+(847,891)
+pasa por aquí.
+
+(907,942)
+¿En serio?
+
+(942,1034)
+¿Puedes decirme si Toda de la
+
+(1034,1057)
+familia Kuki sigue vivo?
+
+(1079,1107)
+1 millón de yenes.
+
+(1122,1144)
+¿Mm?
+
+(1149,1219)
+El precio de esa información. 1 millón.
+
+(1246,1276)
+¡¿Qué?!
+
+(1293,1381)
+Por eso no trato con críos.
+
+(1381,1469)
+¿Entiendes la oferta y la demanda?
+
+(1469,1556)
+La información no es gratis、
+
+(1556,1640)
+y cuanto más peligrosa、,más cara es.
+
+(1648,1695)
+Dime esto...
+
+(1695,1730)
+Dragon Heat...
+
+(1730,1834)
+¿Qué sistema tienen ahí?
+
+(1834,1902)
+Oí que es difícil ganar seguido.
+
+(1902,1955)
+¿Por qué?
+
+(1955,1974)
+¿Cuánto me costará?
+
+(1980,2016)
+1 millón de yenes.
+
+(2089,2169)
+Venga... te lo suplico...
+
+(2169,2224)
+Te lo pagaré de alguna forma...
+
+(2229,2280)
+Jm.
+
+(2280,2344)
+Parece que vas muy desesperado.
+
+(-1,-1)
+...
+
+(2365,2402)
+Vale.
+
+(2402,2479)
+Solo esta vez、te lo apunto a cuenta.
+
+(2480,2519)
+¿Mm? ¿En serio?
+
+(2537,2579)
+Sí.
+
+(2579,2639)
+Nunca pensé que sacaría
+
+(2639,2714)
+dinero de un crío...
+
+(2714,2756)
+Y que...
+
+(2756,2880)
+vería a Ukyo Tatsuya agachar la cabeza...
+
+(2880,2945)
+Todo un espectáculo.
+
+(2945,2982)
+Jajaja...
+
+(2985,3050)
+Tsk... Corta el sarcasmo、viejo.
+
+(3085,3177)
+Regento mi propia arena subterránea.
+
+(3179,3235)
+¿Ah, sí?
+
+(3235,3318)
+¿Y tienes algo、que ver con Dragon Heat?
+
+(3334,3403)
+No... No.
+
+(3403,3485)
+La mía es solo un hobby personal.
+
+(3485,3582)
+Dragon Heat es completamente distinto.
+
+(3582,3665)
+Aunque ambas son arenas subterráneas、
+
+(3665,3697)
+Dragon Heat es muy distinto en
+
+(3697,3756)
+historia y estructura.
+
+(3915,4006)
+Ese sitio tiene una larga historia.
+
+(4006,4103)
+Lleva ahí 50 años.
+
+(4103,4161)
+Los dueños originales...
+
+(4161,4240)
+o promotores、mejor dicho、eran el clan Tojo.
+
+(4240,4313)
+Hasta hace unos 30 años
+
+(4313,4389)
+esa arena era un sitio donde
+
+(4389,4434)
+los jóvenes de Kamurocho
+
+(4434,4524)
+medían su temple.
+
+(4575,4657)
+Justo tras la guerra、montaron una carpa
+
+(4657,4746)
+y crearon un ring para
+
+(4746,4835)
+que los fanfarrones compitieran.
+
+(4835,4871)
+Antes de que nadie se diera cuenta、
+
+(4871,5000)
+habían montado un negocio de apuestas.
+
+(5000,5046)
+En una época de escasez、
+
+(5046,5147)
+era una forma lógica de ocio.
+
+(5147,5239)
+Al principio peleaban yakuza veteranos、,había semi-pros y artistas marciales.
+
+(5239,5347)
+Todos buscaban el título del más fuerte.
+
+(5347,5450)
+Con la energía del ring、
+
+(5450,5523)
+parece que、encima
+
+(5523,5585)
+de esos、
+
+(5585,5656)
+hasta competían soldados americanos.
+
+(5656,5765)
+Eran los viejos tiempos...
+
+(5765,5816)
+Hoy en día、es de guasa
+
+(5816,5861)
+pensar que alguien gane 10
+
+(5861,5924)
+combates seguidos、por fuerte
+
+(5924,5962)
+que sea.
+
+(5985,6013)
+Sí...
+
+(6013,6084)
+Oí el nacimiento de Dragon Heat
+
+(6084,6149)
+de Kuki hace un tiempo.
+
+(6149,6229)
+¿Nadie ha ganado、10 seguidos?
+
+(6251,6348)
+Es solo un rumor...
+
+(6387,6421)
+Pero、al parecer hubo un
+
+(6421,6477)
+boxeador llamado 'Nogi' que
+
+(6477,6543)
+ganó 9 combates seguidos.
+
+(6579,6680)
+Pero eso fue hace 5 o 6 años.
+
+(6680,6798)
+Esa arena hoy es otra cosa.
+
+(6810,6829)
+¿Cómo?
+
+(6851,6966)
+Curiosamente、un montón de clientes se engancharon
+
+(6966,7075)
+al boom del combate、y las apuestas se dispararon.
+
+(7075,7124)
+El hombre detrás de eso、es
+
+(7124,7195)
+el que controla ese territorio...
+
+(7195,7259)
+Kuki Ryutaro.
+
+(7259,7329)
+Renovó el ring drásticamente
+
+(7329,7392)
+y organizó combates emocionantes.
+
+(7392,7486)
+Ganó fortunas con apuestas y entradas.
+
+(7486,7580)
+Cuando metió un sistema de
+
+(7580,7635)
+apuestas online、las cuotas se dispararon.
+
+(7646,7675)
+Sin embargo...
+
+(7679,7728)
+Por aquella época、por alguna razón、
+
+(7728,7792)
+tras cierto día、
+
+(7792,7890)
+el control policial se puso durísimo.
+
+(7890,7986)
+Los ingresos del clan Tojo se hundieron.
+
+(7989,8015)
+¿La policía...?
+
+(8025,8074)
+Sí.
+
+(8074,8184)
+No paraban de ser desmantelados con precisión alarmante.
+
+(8184,8286)
+Claro、el clan Tojo sospechó enseguida.
+
+(8292,8309)
+¿Sospechar de qué?
+
+(8322,8396)
+De que había un traidor delatándolos.
+
+(8411,8523)
+Empezaron a buscar al traidor.
+
+(8523,8660)
+Pero eso hizo tambalear al clan Tojo、
+
+(8660,8746)
+cada familia veía sombras por todas partes、
+
+(8746,8838)
+y se frenaban entre ellas.
+
+(8838,8922)
+Fue un gran alboroto.
+
+(8922,9004)
+Pero no hallaron al traidor.
+
+(9034,9088)
+Un cierto hombre vio la situación
+
+(9088,9146)
+y se movió.
+
+(9188,9300)
+Mientras descubrían las demás fuentes de ingresos、
+
+(9300,9371)
+la familia Kuki aumentaba sin parar sus
+
+(9371,9442)
+ingresos con Dragon Heat.
+
+(9442,9597)
+Se convirtieron en la fuerza dominante del clan Tojo.
+
+(9597,9710)
+Una fuerza que las otras familias temían.
+
+(9710,9778)
+Sin embargo、en esa situación
+
+(9778,9862)
+alguien presentó una queja...
+
+(9862,9903)
+La familia Nioka.
+
+(9910,9968)
+Nioka... Esos...
+
+(9980,10083)
+Irgieron a la fuerza en la sede del clan Tojo y
+
+(10083,10201)
+pidieron gestión conjunta,de Dragon Heat.
+
+(10201,10236)
+El resultado...
+
+(10339,10419)
+La familia Kuki controla la arena、
+
+(10419,10474)
+pero los que pelean son
+
+(10474,10559)
+miembros de cada familia.
+
+(10559,10607)
+Se implantó un sistema
+
+(10607,10676)
+por el que los beneficios de las apuestas
+
+(10676,10756)
+van a la familia
+
+(10756,10825)
+cuyo luchador gana.
+
+(10825,10946)
+Su deber es mantener el orden en el clan Tojo.
+
+(10962,11000)
+Es decir...
+
+(11000,11073)
+¿Cada familia es como una asociación de artes marciales?
+
+(11074,11099)
+Sí.
+
+(11099,11165)
+Aprendes rápido.
+
+(11165,11266)
+Tú eres el representante de la familia Kuki.
+
+(11273,11299)
+Así que va eso...
+
+(11330,11411)
+Vale、lo siguiente es importante.
+
+(11411,11464)
+Al principio、se hizo un sistema que
+
+(11464,11544)
+aseguraba que las ganancias de cada
+
+(11544,11633)
+familia no fuesen demasiado desiguales.
+
+(11633,11750)
+Pero、si un luchador concreto sigue ganando、
+
+(11750,11879)
+el dinero solo irá fluyendo,a su familia.
+
+(11879,11935)
+Eso va contra el mantenimiento
+
+(11935,12026)
+del orden en el clan Tojo.
+
+(-1,-1)
+...
+
+(12072,12111)
+En resumidas cuentas...
+
+(12111,12181)
+Ahora que has ganado 4 combates
+
+(12181,12284)
+seguidos、estás metiendo un pastón.
+
+(12284,12343)
+Seguir ganando provocará
+
+(12343,12428)
+el ascenso en solitario de la familia Kuki、
+
+(12428,12470)
+y eso traerá
+
+(12470,12531)
+la destrucción del orden.
+
+(12531,12672)
+Así que te pongas como te pongas、,te pondrán rivales durísimos.
+
+(12672,12769)
+Tipos como Makabe Hayato.
+
+(12792,12864)
+¿Hasta eso sabes?
+
+(12885,12990)
+Makabe es un secuaz de la familia Nioka.
+
+(12990,13074)
+O sea, que Ukyo vs Makabe
+
+(13074,13182)
+es una guerra proxy Kuki vs Nioka.
+
+(13222,13369)
+Si vuelves a ganar、tu próximo rival,será aún más duro.
+
+(13369,13498)
+Te seguirán tirando luchadores más duros.
+
+(13498,13568)
+Esa es la estructura ahí.
+
+(13568,13712)
+¿Por qué te obsesionas con ganar,10 seguidos、Ukyo?
+
+(13740,13764)
+Porque...
+
+(13832,13904)
+Jejeje...
+
+(13904,13936)
+Así es.
+
+(13936,14056)
+Has aprendido a no soltar información gratis.
+
+(-1,-1)
+...
+
+(14080,14168)
+Un consejo...
+
+(14168,14281)
+Obsesionarte con ganar 10 ahí,te puede costar la vida.
