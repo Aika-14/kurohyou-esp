@@ -41,3 +41,25 @@ Verificación: md5 de la fuente dentro del ISO v0.8 == md5 de la fuente de Alex.
 - Para cuando se traduzca `globals.bin` habrá que revisar si esas fuentes tienen
   «¿ ¡ á é í ó ú ñ» — si no, trasplantar también las de Alex (que son las JP originales
   en el caso de size0/1/2; Alex solo modificó font_subtitles.pspf).
+
+
+## Lecciones (v0.8 → v0.9)
+
+- **v0.8 (descartada)**: se reconstruyó `kurohyou.cpk` con `cricodecs` (replace_bytes + save_bytes)
+  y se actualizó el directory record del ISO → el juego se quedaba **cargando para siempre**.
+  El rebuild reordena la TOC (toc_index cambia en los 25 archivos) — el motor no lo tolera en
+  este CPK (en el scaleform.cpk hacía crashear el menú de escenas).
+- **v0.9 (correcta)** — parcheo quirúrgico sin reordenar la TOC:
+  1. Se añade el `movie.cpk` nuevo (2 322 432 B) **al final** del kurohyou.cpk, alineado a 2048
+     (offset 0xe3c4000).
+  2. Se mueven las copias de ETOC (0xe5fb000) e ITOC (0xe5fb800) al final, tras el movie.
+  3. En la cabecera: EtocOffset=0xe5fb000, ItocOffset=0xe5fb800,
+     EnabledPackedSize=EnabledDataSize=0xe5fc000 (nuevo tamaño total).
+  4. En la fila `movie.cpk` de la TOC: FileSize=ExtractSize=2 322 432,
+     FileOffset = 0xe3c4000 − ContentOffset(2048) = 0xe3c3800.
+  5. ISO: directory record size a 241 156 096 (LE 0xd0a0, BE 0xd0a4).
+  Se escribe el kurohyou.cpk nuevo en 0x24ea8000 (sobra sitio: hay ~45 MB hasta scaleform).
+- Resultado: `Kurohyou_ES_v0.9.iso` carga a la pantalla de título en PPSSPP.
+  Nota del formato: FileOffset del TOC es relativo a ContentOffset (0x800).
+
+Script: tools/font_fix_append.py (reproduce el v0.9 desde el v0.7).
