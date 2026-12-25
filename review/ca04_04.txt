@@ -1,0 +1,32 @@
+(72,135)
+Por favor, para...
+
+(173,253)
+Haré lo que quieras... ¡Lo que sea!
+
+(255,290)
+No necesito nada.
+
+(293,328)
+Ah、ya veo...
+
+(328,401)
+Sigues en libertad condicional、¿verdad?
+
+(401,435)
+Después de aquel suceso...
+
+(460,486)
+P-pero...
+
+(486,541)
+¡Ya sé!
+
+(541,622)
+Sé quién rompió el cuello de ese niño del karate...
+
+(623,637)
+¡¿Qué?!
+
+(656,714)
+¡Eh! ¡¿Qué pasa ahí?!

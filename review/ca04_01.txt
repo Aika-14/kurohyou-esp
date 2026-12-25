@@ -1,0 +1,161 @@
+(101,151)
+¡Tatsuya!
+
+(151,229)
+¿Tienes que andar tan lento?
+
+(229,261)
+Si no nos damos prisa、no
+
+(261,332)
+¡vamos a poder elegir a Yurika-chan!
+
+(332,378)
+Ese PECHO ESCONDIDO y
+
+(378,401)
+CULO MONO
+
+(401,445)
+¡se nos van a escapar!
+
+(476,534)
+Hoy hay un montón de policía、¿no?
+
+(544,571)
+Siempre patrullan
+
+(571,642)
+por esta zona.
+
+(642,693)
+En fin、¡vamos!
+
+(871,919)
+Tío...
+
+(919,969)
+Aquella pelea con tu profesor
+
+(969,1030)
+¡estuvo brutal!
+
+(1030,1110)
+Tatsuya、cada vez estás más duro.
+
+(1126,1210)
+¡Guau! ¡Tus músculos son increíbles!
+
+(1210,1276)
+¿También tienes el six-pack marcado?
+
+(1276,1308)
+¿Puedo tocar?
+
+(1314,1344)
+Lárgate.
+
+(1351,1387)
+Pues...
+
+(1387,1462)
+¿No quieres que te toque,cuando le apetezca?
+
+(1462,1503)
+¿No ves que ya
+
+(1503,1563)
+tienes fans femeninas?
+
+(1568,1602)
+Cállate.
+
+(1629,1678)
+Por cierto...
+
+(1678,1732)
+Toda-san no ha aparecido últimamente.
+
+(-1,-1)
+!
+
+(1784,1832)
+¡Eh、eh!
+
+(1832,1872)
+¿Qué haces?
+
+(1904,1962)
+Pues sí、no lo he visto por aquí...
+
+(1962,2028)
+¿Y a ti qué más da?
+
+(2041,2094)
+Acabo de oír a un cliente
+
+(2094,2157)
+con cara de pocos amigos
+
+(2157,2212)
+preguntando si
+
+(2212,2245)
+Toda ha venido últimamente.
+
+(-1,-1)
+!
+
+(2283,2374)
+Por aquí no suelen venir tipos así.
+
+(2374,2427)
+Mi instinto me dice que era
+
+(2427,2485)
+alguien de la policía.
+
+(2503,2571)
+¿En serio? ¿La pasma ha estado aquí?
+
+(2571,2602)
+Aunque、a mí me da igual
+
+(2602,2671)
+que soy、un ciudadano honrado.
+
+(2707,2730)
+No puede ser...
+
+(2742,2834)
+Era muy maleducado y se quejaba
+
+(2834,2899)
+de los precios de aquí.
+
+(2899,2968)
+Dijo que iba a por unos fideos.
+
+(2972,3010)
+¿Cuándo estuvo aquí?
+
+(3018,3070)
+Hace unos 10 minutos.
+
+(-1,-1)
+!
+
+(3108,3168)
+Pero、no te preocupes.
+
+(3168,3214)
+Aunque vuelva、
+
+(3214,3258)
+yo estaré aquí、así que...
+
+(3298,3367)
+¿Tatsuya-kun? ¿Estás bien?
+
+(3405,3466)
+Me voy.

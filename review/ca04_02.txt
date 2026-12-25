@@ -1,0 +1,35 @@
+(53,98)
+¿Eres tú、Ukyo Tatsuya-kun?
+
+(130,151)
+¿Quién es?
+
+(170,216)
+Qué frío...
+
+(216,273)
+Fingiendo que no me conoces.
+
+(294,315)
+¡¿Takenaka!?
+
+(340,370)
+Solo quería que
+
+(370,458)
+siguieras en contacto.
+
+(458,571)
+Hace tiempo、así que cuéntame,qué has estado haciendo.
+
+(571,628)
+Tengo muchas preguntas.
+
+(630,656)
+¡Mierda!
+
+(684,723)
+¡Alto ahí!
+
+(729,788)
+¡Maldita sea...!

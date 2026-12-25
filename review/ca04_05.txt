@@ -1,0 +1,53 @@
+(39,62)
+¿Estás bien?
+
+(113,173)
+Mi cuello...
+
+(173,266)
+Rápido... Llamad a una ambulancia...
+
+(555,601)
+Eh、eres tú.
+
+(632,733)
+Dijo que perdí por usar
+
+(733,781)
+un karate tan flojo...
+
+(806,841)
+Ukyo...
+
+(841,894)
+¿Por qué estás aquí?
+
+(902,945)
+Necesito preguntarte algo.
+
+(955,992)
+¡¿Qué?!
+
+(992,1039)
+¿V-vas a...?
+
+(1039,1109)
+¿Vas a hacerme lo que,le hiciste a Fujimoto!?
+
+(1121,1160)
+¡No!
+
+(1160,1195)
+Yo nunca hice eso...
+
+(1207,1295)
+¿Lo acabas de hacer otra vez?
+
+(1295,1367)
+¿No va de eso todo este alboroto?
+
+(1367,1426)
+¡Volverás al correccional!
+
+(1426,1483)
+¡Tengo que avisar a la policía!

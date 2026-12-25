@@ -1,0 +1,182 @@
+(30,87)
+Empezamos...
+
+(87,176)
+¡No os perdáis el combate de esta noche!
+
+(176,204)
+¡Este es un auténtico
+
+(204,270)
+combate a muerte por venganza!
+
+(314,375)
+El orgullo de Dragon Heat、
+
+(375,473)
+El Dragón Loco de Kamurocho、Tatsuya
+
+(473,560)
+se enfrenta al taxista de 47 años、
+
+(560,651)
+¡NOBUMICHI!
+
+(651,818)
+Para vengarse de Tatsuya por dañar la columna
+
+(818,952)
+de su hijo、¡ha entrado en este coliseo sin ley!
+
+(-1,-1)
+¡Sí!
+
+(1074,1127)
+¿Cómo te sientes?
+
+(1137,1196)
+¡Vete a la mierda!
+
+(1196,1275)
+¡Deja de meterme en combates así!
+
+(1275,1326)
+Estos tíos con rencor contra mí
+
+(1326,1368)
+solo vienen aquí a desahogarse.
+
+(1404,1490)
+Jejeje... ¿Tienes miedo?
+
+(1491,1528)
+¡Cabrón!
+
+(1528,1573)
+No le tengo miedo a ese viejo.
+
+(1597,1659)
+¡Hora de presentar a los luchadores!
+
+(1659,1721)
+¿Vengará a su hijo
+
+(1721,1799)
+y mandará al feroz dragón
+
+(1799,1876)
+directo al infierno!?
+
+(1876,2007)
+¡A LA COLA!
+
+(2007,2066)
+¡El Vengador Loco!
+
+(2066,2214)
+¡Fujimoto Nobumichi!
+
+(2485,2546)
+Mira su cara.
+
+(2552,2595)
+¿Su cara...? ¿Qué pasa con ella?
+
+(2609,2666)
+¿La ves?
+
+(2666,2708)
+Un padre es capaz de cualquier cosa
+
+(2708,2740)
+por su hijo...
+
+(2740,2816)
+Incluso dar su propia vida.
+
+(2816,2904)
+¡Y más aún si
+
+(2904,2949)
+llevan rencor dentro!
+
+(2992,3057)
+Juegas sucio de verdad、¿eh?
+
+(3064,3099)
+¿A qué te refieres?
+
+(3108,3172)
+Como soy tan fuerte、me has
+
+(3172,3230)
+puesto un rival que irá
+
+(3230,3275)
+a por todas contra mí.
+
+(3275,3350)
+Jajaja...
+
+(3350,3408)
+No hace falta preocuparse.
+
+(3408,3493)
+Ya te lo dije、no soy tan ingenuo.
+
+(3493,3573)
+Te diré algo...
+
+(3573,3675)
+Fujimoto es un veterano de karate que ganó
+
+(3675,3712)
+¡el campeonato de Japón de karate 3 veces!
+
+(3725,3738)
+¿Mm...!?
+
+(3749,3859)
+¡Lo notas, verdad? ¡Ese es el miedo de verdad!
+
+(3859,3918)
+¡Bien está experimentarlo de verdad!
+
+(3961,4034)
+Qué cara más demencial...
+
+(4034,4106)
+Sus ojos son como un lago sin fondo...
+
+(4156,4229)
+¡Pero no puedo echarme atrás ahora!
+
+(4229,4263)
+¡Tengo que hacerlo!
+
+(4291,4334)
+Y ahora...
+
+(4334,4376)
+¡Hora de presentar al
+
+(4376,4474)
+objetivo de la venganza de esta noche!
+
+(4474,4578)
+¡A LA CABEZA!
+
+(4578,4623)
+Viene de ganar 3 combates、
+
+(4623,4821)
+¡El Dragón Loco de Kamurocho、Tatsuya!
+
+(4870,4897)
+Viejo...
+
+(4897,4939)
+Si quieres echarte atrás、es ahora o nunca.
+
+(4964,5059)
+¡Vas a sentir el dolor de mi hijo!
