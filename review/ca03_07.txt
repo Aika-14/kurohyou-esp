@@ -1,0 +1,995 @@
+(28,93)
+Ha conseguido el nuevo título de
+
+(93,148)
+Héroe de Dragon Heat
+
+(148,220)
+¡esta noche!
+
+(220,282)
+¡El vencedor!
+
+(282,350)
+El Dragón Loco de Kamurocho...
+
+(350,485)
+¡Ukyo Tatsuya!
+
+(620,672)
+Hacía tiempo que no veía un combate así.
+
+(672,749)
+Cada vez más interesante.
+
+(749,797)
+¿Crees que ese Ukyo
+
+(797,837)
+seguirá ganando?
+
+(873,924)
+Quién sabe...
+
+(924,970)
+Es fuerte...
+
+(970,1043)
+Pero eso no es lo único que hace falta
+
+(1043,1088)
+en Dragon Heat.
+
+(1118,1200)
+¿No es tu tipo?
+
+(1224,1300)
+Yo prefiero tíos con poder adquisitivo
+
+(1300,1377)
+a fuerza bruta.
+
+(1391,1427)
+Isamu-san...
+
+(1437,1493)
+Dame ya tu tarjeta.
+
+(1511,1590)
+Ay、otra vez se me olvidó.
+
+(1590,1646)
+Te la traigo... la próxima vez.
+
+(1716,1784)
+Eres bastante bueno...
+
+(1784,1850)
+Pero me ocultaste esas
+
+(1850,1914)
+habilidades todo este tiempo.
+
+(1920,2001)
+Reconozco mi derrota.
+
+(2001,2079)
+Oye、¿me escuchas un momento?
+
+(-1,-1)
+?
+
+(2122,2215)
+Yo era igual que tú al principio...
+
+(-1,-1)
+?
+
+(2265,2448)
+Pero、con mi paso por,el club de karate de la universidad
+
+(2448,2573)
+perdí la ingenuidad,y me rehíce.
+
+(2573,2636)
+Fue porque descubrí algo...
+
+(2647,2672)
+¿Qué cosa...?
+
+(2693,2812)
+Que no todos los puños son iguales.
+
+(2828,2887)
+¿No son iguales?
+
+(2899,2954)
+Sí.
+
+(2954,3056)
+Un puño con sentimiento no va de violencia.
+
+(3056,3141)
+A veces puede ayudar a crecer a la gente.
+
+(3141,3230)
+Lo viví en mis propias carnes.
+
+(3246,3291)
+¿Puños con sentimiento...?
+
+(3299,3413)
+Me hice profesor con esa convicción.
+
+(3413,3501)
+Creía que me tocaba a mí
+
+(3501,3575)
+enseñárselo a los jóvenes.
+
+(-1,-1)
+?
+
+(3600,3732)
+Pero... mi idea fue rechazada.
+
+(3732,3813)
+Me echaron enseguida de mi
+
+(3813,3887)
+primer trabajo en un insti.
+
+(3887,3956)
+Por UNA simple bofetada.
+
+(3968,4019)
+¿P-por qué?
+
+(4042,4167)
+Los institutos solo piden,que aguanten.
+
+(-1,-1)
+?
+
+(4185,4250)
+¡A los que no hacen caso a palabras hay que
+
+(4250,4319)
+enseñarles a puñetazos!
+
+(4319,4432)
+¡Los puños con sentimiento se les transmitirán!
+
+(4432,4496)
+Maldita época en la que
+
+(4496,4564)
+no se pueden usar los puños!
+
+(4564,4625)
+El sistema educativo de hoy
+
+(4625,4689)
+no se da cuenta de su valor!
+
+(4689,4745)
+¡Por este puto sistema
+
+(4745,4808)
+salen idiotas como tú!
+
+(4829,4874)
+Puede que tengas razón...
+
+(4881,4926)
+¿Q-qué has dicho?
+
+(4936,4998)
+Si quieres pegar a alguien... le pegas.
+
+(4998,5099)
+Es lo natural.
+
+(5099,5164)
+Además...
+
+(5164,5232)
+Eres muy duro.
+
+(5232,5310)
+Pero... no entiendo algo...
+
+(5324,5345)
+¿Y eso qué es?
+
+(5360,5430)
+¿Por qué no dejaste tu trabajo?
+
+(5430,5493)
+No fuiste fiel a tu idea、al final?
+
+(5507,5568)
+No lo entenderías aunque te lo contara.
+
+(5592,5650)
+Cuéntamelo.
+
+(-1,-1)
+?
+
+(5687,5704)
+Por favor...
+
+(5748,5834)
+Aunque castigar alumnos,con el puño no estaba permitido...
+
+(5834,5889)
+Había algo...
+
+(5889,5965)
+en lo que seguía creyendo.
+
+(5979,6071)
+¿Qué era eso?
+
+(6071,6149)
+Tu idea fue rechazada.
+
+(6149,6213)
+No podías pegar a quien querías...
+
+(6213,6249)
+¿Y aun así creías en algo?
+
+(6252,6295)
+¡Cállate!
+
+(6295,6327)
+Un idiota como tú
+
+(6327,6379)
+no podría entenderlo nunca!
+
+(6379,6415)
+No hables como si
+
+(6415,6447)
+lo supieras todo!
+
+(6490,6520)
+¡Espera!
+
+(6521,6605)
+¡Cierra la boca de una vez!
+
+(6613,6637)
+¡Para!
+
+(6727,6735)
+¡¿Mm!?
+
+(-1,-1)
+?
+
+(-1,-1)
+?
+
+(7086,7115)
+Hazle parar.
+
+(7195,7246)
+No vas a ir a ningún sitio.
+
+(7428,7447)
+Yo...
+
+(7491,7533)
+creo que empiezo a entender.
+
+(7541,7628)
+¿Q-qué...?
+
+(7633,7682)
+¿Cómo lo explico...?
+
+(7682,7735)
+Desde el principio...
+
+(7735,7809)
+Gané el combate、pero no sentí la victoria.
+
+(7809,7846)
+Aunque me dejé la piel contra un tío
+
+(7846,7907)
+que ardía en rabia...
+
+(7907,7987)
+No sentí ninguna satisfacción.
+
+(7987,8057)
+¿Por qué fue eso?
+
+(8057,8147)
+Antes no encontraba la respuesta...
+
+(8147,8179)
+Pero...
+
+(8214,8298)
+Creo que ahora entiendo
+
+(8298,8359)
+lo increíble que fue
+
+(8359,8431)
+que aguantaras todo
+
+(8431,8483)
+lo que aguantaste.
+
+(-1,-1)
+?
+
+(8527,8577)
+Que te haya ganado
+
+(8577,8644)
+aquí ahora...
+
+(8644,8683)
+no es absolutamente nada
+
+(8683,8748)
+comparado con aquello.
+
+(8748,8789)
+No esperaba
+
+(8789,8837)
+que me afectara así...
+
+(8850,8872)
+Je...
+
+(8883,8903)
+¿Qué?
+
+(8917,9009)
+No puedo creer que fueras tú...
+
+(9009,9090)
+Jeje... Ya veo.
+
+(9120,9162)
+¿Q-qué pasa?
+
+(9178,9242)
+Dijiste que te contara
+
+(9242,9343)
+en qué creía、¿verdad?
+
+(9356,9375)
+Sí.
+
+(9382,9494)
+Al final、lo único que me quedaba...
+
+(9494,9542)
+era aguantar.
+
+(-1,-1)
+?
+
+(9570,9630)
+Decidí que pasara lo que pasara...
+
+(9630,9666)
+intentaría transmitir
+
+(9666,9743)
+mi mensaje aguantando.
+
+(9743,9800)
+En eso creía.
+
+(-1,-1)
+?
+
+(9852,9914)
+Aunque fuera solo a una persona...
+
+(9914,9951)
+Estaba seguro de que llegaría
+
+(9951,10096)
+el día en que vendría un alumno que,lo aprendiera...
+
+(10096,10171)
+Creía en ello...
+
+(10171,10214)
+y eso se convirtió en mi
+
+(10214,10284)
+razón para seguir siendo profesor.
+
+(-1,-1)
+?
+
+(10314,10386)
+Lo siento... No eres un idiota.
+
+(10409,10420)
+¿Mm?
+
+(10438,10520)
+Déjame decir una cosa...
+
+(10520,10547)
+Gracias.
+
+(-1,-1)
+?
+
+(10588,10665)
+Dije que creía...
+
+(10665,10724)
+pero en realidad me había rendido.
+
+(10724,10861)
+Pero tú has entendido mi idea.
+
+(10861,10887)
+Escucha...
+
+(10887,10977)
+Aguantando、la gente puede aprender...
+
+(10980,10997)
+Te equivocas.
+
+(-1,-1)
+?
+
+(11036,11093)
+Quieres decir que yo aprendí algo
+
+(11093,11161)
+al aguantar al final、¿verdad?
+
+(11161,11207)
+Eso no es del todo cierto.
+
+(-1,-1)
+?
+
+(11281,11372)
+No aguanté porque quisiera...
+
+(11372,11422)
+Sin duda entendí
+
+(11422,11503)
+tus sentimientos con ello...
+
+(11503,11542)
+Pero antes de eso...
+
+(11542,11598)
+Tus...
+
+(11598,11685)
+puños con sentimiento
+
+(11685,11718)
+me llegaron.
+
+(11742,11781)
+Así que...
+
+(11781,11839)
+Al final、terminé queriendo aguantar.
+
+(-1,-1)
+?
+
+(11892,12020)
+Podían haberte echado...
+
+(12020,12064)
+En eso tienes razón.
+
+(12219,12295)
+Ese ha sido tu combate más duro.
+
+(12295,12328)
+Si sigues peleando
+
+(12328,12388)
+como un animal salvaje、
+
+(12388,12446)
+acabarás perdiendo.
+
+(12446,12486)
+Te falta estrategia.
+
+(12514,12593)
+No necesito tus sermones.
+
+(12634,12693)
+Me voy.
+
+(12714,12736)
+Vale.
+
+(12753,12807)
+Solo me preocupo por ti...
+
+(12894,12956)
+Oye...
+
+(12956,13025)
+¿Por qué no te defendiste al final?
+
+(-1,-1)
+?
+
+(13036,13101)
+¿Por qué recibiste todos sus
+
+(13113,13151)
+golpes sin resistirte?
+
+(13188,13232)
+Por tu culpa.
+
+(-1,-1)
+?
+
+(13290,13345)
+Me dijiste antes...
+
+(13352,13435)
+Que la verdadera fuerza es la filosofía
+
+(13435,13487)
+y se crea con las experiencias.
+
+(13510,13530)
+Sí...
+
+(13557,13620)
+Hasta ahora... no había
+
+(13620,13669)
+vivido ninguna experiencia de verdad.
+
+(13820,13889)
+Así que、aunque fuera un poco...
+
+(13889,13990)
+Quería experimentarlo con mi propio cuerpo.
+
+(13990,14039)
+Yuki me contó en qué consiste
+
+(14039,14107)
+el 'aguante'...
+
+(14166,14268)
+Sí、era lo que te faltaba.
+
+(14284,14325)
+¿Qué quieres decir?
+
+(14350,14414)
+Como dijo Saki...
+
+(14414,14502)
+peleas como un animal salvaje.
+
+(14502,14611)
+Un animal solo tiene dos opciones.
+
+(14611,14699)
+Pelea... o huye...
+
+(14699,14728)
+Si cree que su enemigo es más débil
+
+(14728,14803)
+que él、ataca.
+
+(14803,14872)
+Si es más fuerte、huye.
+
+(14872,14915)
+Pero... así no se consigue
+
+(14915,14971)
+la verdadera fuerza.
+
+(-1,-1)
+?
+
+(15014,15059)
+Lo contrario de atacar es...
+
+(15082,15103)
+¿Huir?
+
+(15122,15165)
+Sí.
+
+(15165,15200)
+¿Qué crees que es defenderse?
+
+(15226,15294)
+Pues defenderse no es atacar...
+
+(15294,15346)
+Así que será...
+
+(15346,15390)
+¿como si fuera una huida?
+
+(15407,15439)
+No.
+
+(15439,15498)
+Es parte de atacar.
+
+(15498,15576)
+O al menos es comparable a atacar.
+
+(15576,15638)
+Dominar ambas cosas
+
+(15638,15712)
+es lo que hace falta para ser verdaderamente fuerte
+
+(15712,15772)
+y acercarte a la victoria.
+
+(15772,15823)
+Si no aprendes eso...
+
+(15823,15870)
+serás un animal para siempre.
+
+(-1,-1)
+?
+
+(16010,16068)
+Los fuertes tienen
+
+(16068,16145)
+experiencia en ambas
+
+(16145,16254)
+y buscan apoderarse de algo...
+
+(16254,16313)
+Algo que es lo más importante
+
+(16313,16360)
+para ganar un combate.
+
+(16378,16400)
+¿Qué es?
+
+(16435,16495)
+Aunque fuera solo a una persona...
+
+(16495,16533)
+Estaba seguro de que
+
+(16533,16599)
+llegaría un alumno que,lo
+
+(16599,16678)
+aprendiera...
+
+(16678,16752)
+Creía en ello...
+
+(16752,16797)
+y eso se convirtió en mi
+
+(16797,16866)
+razón para seguir siendo profesor.
+
+(16912,16940)
+¿Razón?
+
+(16952,16994)
+Así es.
+
+(16994,17040)
+Si descubres tu razón de ser、
+
+(17040,17114)
+el camino se revela solo.
+
+(17114,17176)
+Entenderás
+
+(17176,17229)
+qué tienes que hacer.
+
+(17229,17274)
+¿Cómo debo ganar?
+
+(17274,17343)
+¿Para qué debo ganar?
+
+(17343,17377)
+Todo...
+
+(17406,17432)
+...es la razón.
+
+(17589,17649)
+¿Qué quieres tú?
+
+(17661,17747)
+Sabes aikido、¿verdad?
+
+(17747,17782)
+¿Me enseñas a defenderme?
+
+(17842,17898)
+Será muy duro.
+
+(17909,17949)
+Eso es lo que espero.
+
+(17970,18030)
+Espero que me pagues.
+
+(18061,18097)
+Volverás aquí、¿no?
+
+(18138,18196)
+Ese era el plan.
+
+(18196,18270)
+pero eso cambió hace un rato.
+
+(18270,18330)
+Ya no queda rencor
+
+(18330,18356)
+que deba quitarme.
+
+(-1,-1)
+?
+
+(18429,18501)
+Ven cuando quieras.
+
+(18501,18584)
+Te enseñaré、solo a ti.
+
+(18880,18942)
+Perdona...
+
+(18942,19004)
+La reunión se alargó más de lo esperado.
+
+(19021,19130)
+Una reunión、dices?
+
+(19130,19230)
+Huelo perfume extranjero turbio.
+
+(19230,19288)
+¿De qué club es ella?
+
+(19291,19404)
+Je、no puedo con tu
+
+(19404,19440)
+olfato、Take-san.
+
+(19472,19548)
+Enhorabuena por el ascenso a jefe de sección.
+
+(19838,19913)
+Nunca pensé que aquel enclenque
+
+(19913,19978)
+acabaría de jefe de división.
+
+(19992,20076)
+Todo gracias a tu formación、Take-san.
+
+(20076,20127)
+Tu persistencia te hizo ganarte el
+
+(20127,20252)
+apodo de 'La Víbora de la Primera División'.
+
+(20252,20320)
+Ya hace 15 años...
+
+(20330,20368)
+Casi han pasado 15 años
+
+(20368,20460)
+desde el suceso...
+
+(20460,20548)
+La prescripción vence pronto.
+
+(20548,20604)
+Aunque la central disolvió
+
+(20604,20659)
+el caso,se mantuvo un tiempo.
+
+(20670,20733)
+He oído que incluso tras cambiarte
+
+(20733,20794)
+de departamento、siguen
+
+(20794,20823)
+vigilándote sin descanso.
+
+(20866,20958)
+Por eso te he llamado tan de repente.
+
+(21106,21187)
+Hoy he recibido un soplo
+
+(21187,21246)
+del informante de siempre.
+
+(21246,21306)
+Nadie ha visto a este hombre
+
+(21306,21341)
+en varios días.
+
+(21399,21472)
+No ser visto en su propio territorio
+
+(21472,21534)
+es prácticamente no existir para él.
+
+(21534,21573)
+Dice que no cabe duda de que
+
+(21573,21624)
+algo ha pasado en la familia Kuki
+
+(21624,21680)
+o el clan Tojo.
+
+(21702,21822)
+¿Cómo de fiable ha sido últimamente?
+
+(21838,21898)
+Sin problemas.
+
+(21898,21959)
+Hace unos días、nos avisó de las actividades
+
+(21959,22020)
+ilegales de esos tipos en
+
+(22020,22080)
+el local de alterne que regentan.
+
+(22080,22153)
+Su información fue impecable.
+
+(22153,22222)
+Gracias a él、los pillamos facilísimo.
+
+(22244,22333)
+Nunca nos ha dado datos falsos、¿no?
+
+(22361,22441)
+Quizá sea casualidad
+
+(22441,22495)
+pero este año justo vence la
+
+(22495,22580)
+prescripción de aquel caso.
+
+(22580,22617)
+Aunque sea algo pequeño、
+
+(22617,22654)
+quiero que se compruebe.
+
+(22665,22681)
+Vale.
+
+(22714,22775)
+Existe la remota posibilidad de que
+
+(22775,22849)
+el sospechoso haya huido.
+
+(22849,22896)
+Hay que tomar medidas en los aeropuertos.
+
+(22896,22937)
+¿Puedes encargarte ya?
+
+(22950,22983)
+Por supuesto.
+
+(23012,23094)
+Voy a realizar un registro a fondo de Kamurocho.
+
+(23121,23204)
+Perdona las molestias justo
+
+(23204,23298)
+después de tu ascenso.
+
+(23313,23378)
+No pasa nada. Este caso de incendio
+
+(23378,23439)
+es especial para mí.
+
+(23439,23497)
+Nunca se encontró al culpable
+
+(23497,23572)
+y yo era el responsable...
+
+(23595,23646)
+Ya veo...
+
+(23646,23728)
+Ese perfeccionismo es típico de ti.
+
+(23728,23822)
+Pero、entonces eras solo un novato.
+
+(23822,23891)
+No tienes que culparte tanto.
+
+(23893,23986)
+Pero es un hecho.
+
+(23986,24047)
+Sin contar la humillación,de la prescripción...
+
+(24068,24138)
+Mm...
+
+(24138,24195)
+Los tíos como tú
+
+(24195,24245)
+me fascinan.
+
+(24245,24313)
+Te gustan las mujeres y el juego
+
+(24313,24401)
+y tienes fama de ser bueno en ambos.
+
+(24401,24462)
+Encima、tu rendimiento en investigación
+
+(24462,24530)
+es el mejor de todos.
+
+(24530,24583)
+Eres todo un personaje.
+
+(24620,24711)
+Por favor、me halagas...
