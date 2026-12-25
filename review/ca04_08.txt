@@ -448,14 +448,26 @@ Sí.
 (12393,12457)
 Con un padre así a su lado、
 
-(-1,-1)
-Tsk...
+(12457,12531)
+Tsuneo seguro que andará
 
 (-1,-1)
 Tsk...
 
 (-1,-1)
 Tsk...
+
+(12611,12660)
+¿De verdad lo hiciste?
+
+(-1,-1)
+Tsk...
+
+(12701,12746)
+¿Por qué no le dijiste
+
+(12746,12823)
+simplemente que no fuiste tú?
 
 (12823,12867)
 cuando te preguntó por ello?

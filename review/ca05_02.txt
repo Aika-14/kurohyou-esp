@@ -1,0 +1,92 @@
+(-1,-1)
+Mejor voy a la oficina de Kuki.
+
+(99,139)
+Bienvenido de vuelta.
+
+(166,214)
+Estaba en la ducha.
+
+(327,373)
+¡Eh!
+
+(403,472)
+Tienes el pie lesionado. Déjame verlo.
+
+(533,635)
+Duele muchísimo. ¿Qué opinas?,¿Puedo seguir peleando?
+
+(657,742)
+Podrás andar si te lo vendamos、pero...
+
+(761,780)
+¿Pero?
+
+(786,848)
+El ligamento está bastante roto.
+
+(848,933)
+Será un dolor tremendo si te pegan,con una patada baja.
+
+(933,992)
+Tardará un par de semanas en curarse.
+
+(-1,-1)
+Mejor voy a la oficina de Kuki.
+
+(1064,1121)
+No estás en estado de pelear.
+
+(1121,1175)
+Toma、déjame curarte eso.
+
+(1377,1418)
+Oye...
+
+(1418,1450)
+¿Tienes amigos?
+
+(1466,1521)
+¿Amigos?
+
+(1521,1593)
+No iba mucho al insti...
+
+(1593,1642)
+así que no tengo muchos.
+
+(1642,1703)
+Quizá uno o dos...
+
+(1703,1770)
+Es lo que hay... ¿Y tú?
+
+(1822,1924)
+No tengo amigos. Siempre he estado solo.
+
+(1924,1960)
+Desde que nací.
+
+(1969,2012)
+Mm...
+
+(2012,2072)
+Debes de ser un tipo solitario.
+
+(2072,2106)
+Vale、ya está.
+
+(2251,2288)
+Primero...
+
+(2288,2364)
+Tengo que hablar con Kuki.
+
+(2364,2416)
+Para saber si el que vi
+
+(2416,2446)
+era de verdad Toda...
+
+(-1,-1)
+Mejor voy a la oficina de Kuki.

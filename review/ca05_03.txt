@@ -1,0 +1,89 @@
+(143,201)
+¿Qué haces aquí?
+
+(201,266)
+Creo haberte dicho que no deambularas tanto.
+
+(327,419)
+Venga、deja ese nombre de 'Dragón Loco'
+
+(419,475)
+solo para el ring...
+
+(506,598)
+El restaurante chino、Choraku...,Lo vi por la ventana.
+
+(602,634)
+¿A quién?
+
+(649,754)
+¡A Toda! ¡El tío que supuestamente 'maté'!
+
+(754,813)
+¡¿Qué significa esto? ¡Contéstame!
+
+(830,946)
+¿A quién crees que le estás hablando,así、mocoso?
+
+(1057,1105)
+Toda está muerto.
+
+(1137,1209)
+¿Pues a quién vi yo?
+
+(1218,1279)
+Escucha、Tatsuya...
+
+(1279,1387)
+No es de extrañar.. Viste una visión.
+
+(1387,1475)
+Una visión nacida de tu culpa por
+
+(1475,1608)
+haber matado y querer huir.
+
+(1610,1677)
+¡No fue ninguna visión!
+
+(1677,1743)
+¿Y dónde está tu prueba?
+
+(1743,1803)
+¿Dónde está la prueba de que Toda vive?
+
+(1813,1888)
+¡Lo vi con mis propios ojos!
+
+(1908,2025)
+Je、eres un crío de verdad、¿eh?
+
+(2025,2067)
+Escucha...
+
+(2067,2132)
+Hay dos tipos de personas.
+
+(2132,2220)
+Los que florecen bajo presión、
+
+(2220,2283)
+y los que esta aplastados por ella.
+
+(-1,-1)
+!
+
+(2296,2384)
+¿Cuál eres tú?
+
+(-1,-1)
+!
+
+(2456,2538)
+Este es tu próximo rival.
+
+(2543,2648)
+Makabe Hayato... De Okinawa.
+
+(2648,2755)
+Un peleador callejero capaz de mandar

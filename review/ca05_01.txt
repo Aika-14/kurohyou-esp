@@ -1,0 +1,167 @@
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(97,141)
+¿Viste eso?
+
+(141,211)
+¡Takenaka no estaba contento!
+
+(211,256)
+Jejeje...
+
+(279,323)
+¿Por qué estás...?
+
+(326,358)
+¿Mm?
+
+(358,417)
+Porque me preocupaba.
+
+(417,517)
+No sabía nada de ti desde que te fuiste.
+
+(517,572)
+Te he estado buscando por todas partes.
+
+(612,640)
+¿Un cigarro?
+
+(674,703)
+Gracias...
+
+(815,867)
+Oye、Tatsuya...
+
+(867,936)
+¿Es verdad que peleas en Dragon Heat?
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(943,1004)
+¿Quién... te lo dijo?
+
+(1013,1081)
+¿Mm? Bueno...
+
+(1081,1188)
+Tengo muchos contactos.
+
+(1188,1262)
+Cuando busco información、
+
+(1262,1329)
+siempre acaba llegándome.
+
+(1329,1373)
+Jejeje.
+
+(1398,1436)
+¿Fue Kuki?
+
+(1436,1523)
+¿Se le escapó a algún parroquiano?
+
+(1523,1544)
+¿O fue...?
+
+(1693,1736)
+Tatsuya.
+
+(1736,1792)
+Perdona lo de antes.
+
+(1792,1843)
+Me pasé de la raya.
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(1889,2016)
+Fue una putada hacérselo a un colega.
+
+(2016,2065)
+Por eso me preocupaba.
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(2093,2131)
+No volviste a
+
+(2131,2220)
+ponerte en contacto desde aquel día.
+
+(2220,2266)
+¿Estás bien?
+
+(2266,2330)
+¿Qué pasó después de que nos fuéramos?
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(2360,2424)
+¿Cómo fue?
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(2451,2535)
+¡Eh! Somos amigos、¿no?
+
+(2535,2635)
+Venga... Puedes contármelo.
+
+(2663,2737)
+Lo sabía... Me vendiste a la policía.
+
+(2803,2845)
+Lo entendiste mal.
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
+
+(2885,2980)
+Nunca te consideré un amigo.
+
+(3008,3037)
+Tatsuya...
+
+(3045,3104)
+¿Tú no sientes lo mismo?
+
+(3104,3154)
+Solo estabas conmigo
+
+(3154,3252)
+por los beneficios.
+
+(3252,3356)
+Era por el dinero y las mujeres.
+
+(3356,3421)
+Nunca fuimos amigos.
+
+(3426,3456)
+Oye...
+
+(3462,3503)
+No vuelvas a acercarte a mí.
+
+(3595,3607)
+Mierda...
+
+(3655,3738)
+Tu pie derecho...
+
+(3738,3842)
+Así que va de eso、¿eh、Tatsuya?
+
+(3842,3907)
+Ya me hago una idea.
+
+(-1,-1)
+Mierda... el pie derecho...,Voy a la enfermería.
