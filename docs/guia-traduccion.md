@@ -61,3 +61,4 @@ ocupar más caracteres visibles que el original** en ningún segmento.
 | EXP | EXP |
 | yen / ¥ | yenes / ¥ |
 | hostess | hostess (término del juego) |
+# Entorno de build: mipc (Arch Linux, 4 núcleos, 16GB)

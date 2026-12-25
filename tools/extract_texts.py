@@ -3,8 +3,8 @@
 a archivos JSON editables con offsets exactos para reinserción.
 
 Fuentes:
-  1. en_globals/globals.bin  -> strings UTF-16LE (menús, objetos, correos, misiones)
-  2. en_scaleform/scaleform/*/*.csv -> subtítulos de las escenas (texto UTF-8)
+  1. /home/baikal/kurohyou/en_globals/globals.bin  -> strings UTF-16LE (menús, objetos, correos, misiones)
+  2. /home/baikal/kurohyou/en_scaleform/scaleform/*/*.csv -> subtítulos de las escenas (texto UTF-8)
 """
 import json, os, re, glob
 
@@ -50,7 +50,7 @@ def main():
     out = {}
 
     # 1. globals.bin
-    with open('en_globals/globals.bin', 'rb') as f:
+    with open('/home/baikal/kurohyou/en_globals/globals.bin', 'rb') as f:
         gdata = f.read()
     strings = extract_utf16_strings(gdata, 3)
     out['globals'] = [
@@ -61,7 +61,7 @@ def main():
 
     # 2. subtítulos CSV
     subs = []
-    for p in sorted(glob.glob('en_scaleform/scaleform/*/*.csv')):
+    for p in sorted(glob.glob('/home/baikal/kurohyou/en_scaleform/scaleform/*/*.csv')):
         rel = p.replace('en_scaleform/', '')
         with open(p, 'rb') as f:
             raw = f.read()
@@ -76,9 +76,9 @@ def main():
     total_sub = sum(len(s['entries']) for s in subs)
     print(f'subtítulos: {len(subs)} archivos, {total_sub} líneas')
 
-    with open('texts_extracted.json', 'w', encoding='utf-8') as f:
+    with open('/home/baikal/kurohyou/texts_extracted.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print('escrito texts_extracted.json')
+    print('escrito /home/baikal/kurohyou/texts_extracted.json')
 
 if __name__ == '__main__':
     main()
