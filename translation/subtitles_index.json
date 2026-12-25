@@ -1,0 +1,314 @@
+{
+ "scaleform/dummy/dummy.csv": {
+  "offset": 909430784,
+  "size": 0
+ },
+ "scaleform/ca10_05/ca10_05.csv": {
+  "offset": 909432832,
+  "size": 7071
+ },
+ "scaleform/ca10_04b/ca10_04b.csv": {
+  "offset": 920844288,
+  "size": 566
+ },
+ "scaleform/ca10_04/ca10_04.csv": {
+  "offset": 923320320,
+  "size": 10577
+ },
+ "scaleform/ca10_03/ca10_03.csv": {
+  "offset": 939327488,
+  "size": 4712
+ },
+ "scaleform/ca10_02/ca10_02.csv": {
+  "offset": 949448704,
+  "size": 1408
+ },
+ "scaleform/ca10_01/ca10_01.csv": {
+  "offset": 951619584,
+  "size": 15455
+ },
+ "scaleform/ca09_08/ca09_08.csv": {
+  "offset": 965627904,
+  "size": 3409
+ },
+ "scaleform/ca09_07/ca09_07.csv": {
+  "offset": 969426944,
+  "size": 6600
+ },
+ "scaleform/ca09_06/ca09_06.csv": {
+  "offset": 976427008,
+  "size": 4286
+ },
+ "scaleform/ca09_05/ca09_05.csv": {
+  "offset": 981274624,
+  "size": 1518
+ },
+ "scaleform/ca09_04/ca09_04.csv": {
+  "offset": 983859200,
+  "size": 1459
+ },
+ "scaleform/ca09_03/ca09_03.csv": {
+  "offset": 985960448,
+  "size": 490
+ },
+ "scaleform/ca09_02/ca09_02.csv": {
+  "offset": 987064320,
+  "size": 4860
+ },
+ "scaleform/ca09_01/ca09_01.csv": {
+  "offset": 989751296,
+  "size": 4954
+ },
+ "scaleform/ca08_06/ca08_06.csv": {
+  "offset": 994113536,
+  "size": 7873
+ },
+ "scaleform/ca08_05/ca08_05.csv": {
+  "offset": 1001568256,
+  "size": 5517
+ },
+ "scaleform/ca08_04/ca08_04.csv": {
+  "offset": 1008109568,
+  "size": 1069
+ },
+ "scaleform/ca08_03/ca08_03.csv": {
+  "offset": 1008922624,
+  "size": 13152
+ },
+ "scaleform/ca08_02/ca08_02.csv": {
+  "offset": 1023096832,
+  "size": 3718
+ },
+ "scaleform/ca08_01/ca08_01.csv": {
+  "offset": 1024808960,
+  "size": 6435
+ },
+ "scaleform/ca07_08/ca07_08.csv": {
+  "offset": 1028251648,
+  "size": 8970
+ },
+ "scaleform/ca07_07/ca07_07.csv": {
+  "offset": 1037502464,
+  "size": 3483
+ },
+ "scaleform/ca07_06/ca07_06.csv": {
+  "offset": 1041649664,
+  "size": 4409
+ },
+ "scaleform/ca07_05/ca07_05.csv": {
+  "offset": 1044803584,
+  "size": 2859
+ },
+ "scaleform/ca07_04/ca07_04.csv": {
+  "offset": 1049485312,
+  "size": 503
+ },
+ "scaleform/ca07_03/ca07_03.csv": {
+  "offset": 1050875904,
+  "size": 336
+ },
+ "scaleform/ca07_02/ca07_02.csv": {
+  "offset": 1051078656,
+  "size": 726
+ },
+ "scaleform/ca07_01/ca07_01.csv": {
+  "offset": 1052076032,
+  "size": 2058
+ },
+ "scaleform/ca06_08/ca06_08.csv": {
+  "offset": 1053429760,
+  "size": 6479
+ },
+ "scaleform/ca06_07/ca06_07.csv": {
+  "offset": 1059356672,
+  "size": 2148
+ },
+ "scaleform/ca06_06/ca06_06.csv": {
+  "offset": 1063788544,
+  "size": 4947
+ },
+ "scaleform/ca06_05/ca06_05.csv": {
+  "offset": 1069318144,
+  "size": 8395
+ },
+ "scaleform/ca06_04/ca06_04.csv": {
+  "offset": 1074679808,
+  "size": 1536
+ },
+ "scaleform/ca06_03/ca06_03.csv": {
+  "offset": 1075593216,
+  "size": 2671
+ },
+ "scaleform/ca06_02/ca06_02.csv": {
+  "offset": 1077919744,
+  "size": 3263
+ },
+ "scaleform/ca06_01/ca06_01.csv": {
+  "offset": 1081407488,
+  "size": 1259
+ },
+ "scaleform/ca05_12/ca05_12.csv": {
+  "offset": 1082847232,
+  "size": 4104
+ },
+ "scaleform/ca05_11/ca05_11.csv": {
+  "offset": 1087285248,
+  "size": 256
+ },
+ "scaleform/ca05_10/ca05_10.csv": {
+  "offset": 1088227328,
+  "size": 521
+ },
+ "scaleform/ca05_09/ca05_09.csv": {
+  "offset": 1090279424,
+  "size": 2026
+ },
+ "scaleform/ca05_08/ca05_08.csv": {
+  "offset": 1094068224,
+  "size": 176
+ },
+ "scaleform/ca05_07/ca05_07.csv": {
+  "offset": 1094402048,
+  "size": 169
+ },
+ "scaleform/ca05_06/ca05_06.csv": {
+  "offset": 1094764544,
+  "size": 7619
+ },
+ "scaleform/ca05_05/ca05_05.csv": {
+  "offset": 1101568000,
+  "size": 1126
+ },
+ "scaleform/ca05_04/ca05_04.csv": {
+  "offset": 1102614528,
+  "size": 699
+ },
+ "scaleform/ca05_03/ca05_03.csv": {
+  "offset": 1103579136,
+  "size": 2083
+ },
+ "scaleform/ca05_02/ca05_02.csv": {
+  "offset": 1105231872,
+  "size": 1083
+ },
+ "scaleform/ca05_01/ca05_01.csv": {
+  "offset": 1106630656,
+  "size": 1759
+ },
+ "scaleform/ca04_09/ca04_09.csv": {
+  "offset": 1107963904,
+  "size": 389
+ },
+ "scaleform/ca04_08/ca04_08.csv": {
+  "offset": 1110708224,
+  "size": 7841
+ },
+ "scaleform/ca04_07/ca04_07.csv": {
+  "offset": 1118808064,
+  "size": 2252
+ },
+ "scaleform/ca04_06/ca04_06.csv": {
+  "offset": 1121892352,
+  "size": 145
+ },
+ "scaleform/ca04_05/ca04_05.csv": {
+  "offset": 1122199552,
+  "size": 589
+ },
+ "scaleform/ca04_04/ca04_04.csv": {
+  "offset": 1123108864,
+  "size": 358
+ },
+ "scaleform/ca04_03/ca04_03.csv": {
+  "offset": 1123807232,
+  "size": 5175
+ },
+ "scaleform/ca04_02/ca04_02.csv": {
+  "offset": 1133406208,
+  "size": 378
+ },
+ "scaleform/ca04_01/ca04_01.csv": {
+  "offset": 1134385152,
+  "size": 1869
+ },
+ "scaleform/ca03_07/ca03_07.csv": {
+  "offset": 1135562752,
+  "size": 12428
+ },
+ "scaleform/ca03_06/ca03_06.csv": {
+  "offset": 1146843136,
+  "size": 3917
+ },
+ "scaleform/ca03_05/ca03_05.csv": {
+  "offset": 1152561152,
+  "size": 376
+ },
+ "scaleform/ca03_03/ca03_03.csv": {
+  "offset": 1153386496,
+  "size": 3462
+ },
+ "scaleform/ca03_02/ca03_02.csv": {
+  "offset": 1158791168,
+  "size": 1289
+ },
+ "scaleform/ca03_01/ca03_01.csv": {
+  "offset": 1159999488,
+  "size": 2493
+ },
+ "scaleform/ca02_07/ca02_07.csv": {
+  "offset": 1162926080,
+  "size": 5166
+ },
+ "scaleform/ca02_06/ca02_06.csv": {
+  "offset": 1169577984,
+  "size": 3594
+ },
+ "scaleform/ca02_05/ca02_05.csv": {
+  "offset": 1175580672,
+  "size": 917
+ },
+ "scaleform/ca02_04/ca02_04.csv": {
+  "offset": 1176348672,
+  "size": 3232
+ },
+ "scaleform/ca02_03/ca02_03.csv": {
+  "offset": 1180782592,
+  "size": 708
+ },
+ "scaleform/ca02_02b/ca02_02b.csv": {
+  "offset": 1182046208,
+  "size": 465
+ },
+ "scaleform/ca02_02/ca02_02.csv": {
+  "offset": 1182537728,
+  "size": 5909
+ },
+ "scaleform/ca02_01/ca02_01.csv": {
+  "offset": 1195923456,
+  "size": 205
+ },
+ "scaleform/ca01_05/ca01_05.csv": {
+  "offset": 1197246464,
+  "size": 3671
+ },
+ "scaleform/ca01_04/ca01_04.csv": {
+  "offset": 1202606080,
+  "size": 1067
+ },
+ "scaleform/ca01_03/ca01_03.csv": {
+  "offset": 1205686272,
+  "size": 1542
+ },
+ "scaleform/ca01_02/ca01_02.csv": {
+  "offset": 1207197696,
+  "size": 8392
+ },
+ "scaleform/ca01_01b/ca01_01b.csv": {
+  "offset": 1224826880,
+  "size": 2143
+ },
+ "scaleform/ca01_01/ca01_01.csv": {
+  "offset": 1233463296,
+  "size": 1525
+ }
+}

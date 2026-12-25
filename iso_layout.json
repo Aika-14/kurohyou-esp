@@ -1,0 +1,22 @@
+{
+  "_comment": "Offsets absolutos del ISO inglés Team K4L v1.2 (kurohyou_EN.iso). Verificados por comparación de bytes.",
+  "iso_size": 1237743616,
+  "kurohyou_cpk": {
+    "offset": "0x24ea8000",
+    "size": 238828088
+  },
+  "globals_cpk": {
+    "offset_in_kurohyou_cpk": "0x529f800",
+    "absolute_offset": "0x2a148000",
+    "size": 1921360
+  },
+  "globals_bin": {
+    "offset_in_globals_cpk": "0x800",
+    "absolute_offset": "0x2a148800",
+    "size": 1914720
+  },
+  "scaleform_cpk": {
+    "offset": "0x36060000",
+    "size": 331379544
+  }
+}
