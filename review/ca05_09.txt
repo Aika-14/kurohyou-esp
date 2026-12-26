@@ -1,0 +1,173 @@
+(192,243)
+Lo sabía...
+
+(243,286)
+Me está usando...
+
+(306,349)
+Tatsuya-kun...
+
+(349,391)
+Tatsuya-kun...
+
+(391,417)
+¡Tatsuya!
+
+(-1,-1)
+!
+
+(477,595)
+De verdad no te lo recomiendo.
+
+(595,633)
+¿Vas a pelear?
+
+(645,663)
+Sí.
+
+(675,717)
+¿No será mejor saltarte este?
+
+(731,783)
+¿Y mi racha de victorias?
+
+(801,876)
+Pues... se acabará si no peleas.
+
+(906,924)
+¡Pues no lo haré!
+
+(947,1001)
+V-vale、de acuerdo...
+
+(1001,1054)
+Saca el otro pie.
+
+(1152,1241)
+Si te vendo ambos pies
+
+(1241,1270)
+ocultará la lesión.
+
+(1371,1434)
+No... Él ya lo sabe.
+
+(1543,1642)
+No podemos perder contra ese idiota de Kuki.
+
+(1642,1718)
+¡Hay que defender el honor de la familia Nioka!
+
+(1725,1791)
+¡No se preocupe、jefe!
+
+(1791,1863)
+¡Yo ganaré!
+
+(1863,1938)
+Tengo buena información...
+
+(2020,2174)
+Escucha、Tatsuya. Si pierdes、estás acabado.
+
+(2186,2230)
+10 victorias seguidas.
+
+(2230,2264)
+No lo olvides.
+
+(2308,2342)
+¡Oye、tú!
+
+(2342,2411)
+¡No soy tu herramienta!
+
+(2411,2494)
+Pagaré mi deuda algún día、
+
+(2494,2539)
+pero hasta entonces...
+
+(2539,2632)
+DESTRUIRÉ a todo el que me pongas
+
+(2632,2682)
+para ganar con tus sucios trucos.
+
+(2700,2738)
+¿Trucos sucios?
+
+(2817,2970)
+¡Señoras y señores!
+
+(2970,3067)
+¡Esta noche tenemos una auténtica pelea
+
+(3067,3173)
+de perros para ustedes!
+
+(3203,3317)
+¡A LA COLA!
+
+(3317,3353)
+El peleador callejero que
+
+(3353,3402)
+dominó Ryukyu、
+
+(3402,3593)
+¡El Perro Loco — Makabe Hayato!
+
+(3695,3818)
+¡A LA CABEZA!
+
+(3818,3888)
+Nuestro Dragón Loco、
+
+(3888,4007)
+que viene de 4 victorias seguidas、
+
+(4007,4146)
+¡TAT-TSU-YA!
+
+(4214,4341)
+¿Qué pasa con tu pie?
+
+(4348,4414)
+¡Lárgate、marrano!
+
+(4414,4442)
+Tú perteneces a una granja de cerdos、
+
+(4442,4504)
+no a este ring.
+
+(4507,4570)
+Jejejeje...
+
+(4570,4662)
+¿Cuánto más vas a ladrar?
+
+(4709,4768)
+Eres el siguiente...
+
+(4768,4783)
+Tenma.
+
+(4794,4896)
+Ahora、el Perro Loco contra el Dragón Loco...
+
+(4896,4936)
+Aquí las reglas sobran、
+
+(4936,4989)
+¡el resultado es impredecible!
+
+(4989,5038)
+¡Es una pelea por el título de
+
+(5038,5100)
+'Rey de la Calle'!
+
+(5100,5168)
+¡VAMOS、BABY!

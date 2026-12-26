@@ -1,0 +1,359 @@
+(30,92)
+Tenma... Aguant.
+
+(120,168)
+Tatsuya...
+
+(168,252)
+Eres un tipo duro de verdad...
+
+(252,290)
+Conseguiste tumbar
+
+(290,352)
+a esa bestia...
+
+(390,413)
+Tenma...
+
+(413,468)
+¿Por qué les mentiste?
+
+(490,535)
+Jejeje...
+
+(535,600)
+Me arrepiento un poco.
+
+(600,664)
+Ni siquiera me hizo falta
+
+(664,735)
+hacer eso para ayudarte.
+
+(735,795)
+Tatsuya... Realmente
+
+(795,852)
+eres absurdamente fuerte...
+
+(860,888)
+¿Por qué...?
+
+(909,962)
+Ya te lo dije...
+
+(962,1081)
+No pude contactarte tras irte,a la oficina de usureros.
+
+(1081,1204)
+Ese detective、Takenaka、,te está persiguiendo obsesivamente.
+
+(1204,1313)
+Pensé que quizá te había pasado algo malo...
+
+(1313,1384)
+Al investigar、resultó que acerté.
+
+(-1,-1)
+...
+
+(1422,1515)
+No podía dejar que mataran a un amigo
+
+(1515,1581)
+por unos malditos cerdos、¿o sí?
+
+(1581,1677)
+Asi que te eché una mano...
+
+(1677,1754)
+Estos de Nioka son tontos.
+
+(1754,1842)
+Fue facilísimo engañarlos.
+
+(1849,1898)
+Idiota...
+
+(1898,1994)
+¿Por qué arriesgaste tu vida por mí?
+
+(1994,2092)
+¡Pensaba que me habías vendido!
+
+(2111,2180)
+Jejeje...
+
+(2180,2266)
+Antes moriría yo...
+
+(2266,2325)
+que vender a un amigo.
+
+(-1,-1)
+...
+
+(2383,2460)
+Oye、Tatsuya...
+
+(2460,2580)
+El dinero... Las mujeres... El poder...
+
+(2580,2640)
+Otros quizá andan
+
+(2640,2677)
+contigo
+
+(2677,2781)
+solo por conseguir eso...
+
+(2781,2811)
+Pero yo...
+
+(2811,2846)
+¡Vale、cállate!
+
+(2864,2947)
+Yo simplemente
+
+(2947,3006)
+disfrutaba estando
+
+(3006,3058)
+contigo...
+
+(3077,3103)
+Tenma...
+
+(3123,3251)
+Eso es ser amigos...
+
+(3251,3277)
+¿Verdad?
+
+(3309,3409)
+¡Eh、eh、Tenma!
+
+(3409,3451)
+¡Aguanta!
+
+(3451,3475)
+¡Tenma!
+
+(3543,3584)
+¡Por aquí、viejo!
+
+(3584,3625)
+¡Tienes que ayudarle!
+
+(3679,3750)
+Costillas rotas...
+
+(3750,3881)
+Muchas fracturas...
+
+(3881,3975)
+Pero los órganos están bien.
+
+(3975,4079)
+Parece que protegió bien la cabeza.
+
+(4079,4134)
+Tendré que revisarlo、
+
+(4134,4196)
+pero creo que estará bien.
+
+(4196,4262)
+Con los cuidados adecuados、
+
+(4262,4303)
+se recuperará rápido.
+
+(4309,4345)
+¿Estás seguro?
+
+(4345,4388)
+¡Si mientes te mato!
+
+(4400,4460)
+¡Corta ya、idiota!
+
+(4460,4519)
+Si el jefe dice que estará bien、
+
+(4519,4546)
+¡estará bien!
+
+(4592,4650)
+Pero、esto es genial.
+
+(4665,4685)
+¿Mm?
+
+(4700,4780)
+Dijiste que estabas solo...
+
+(4780,4826)
+Pero sí tienes un amigo.
+
+(-1,-1)
+...
+
+(4874,4890)
+Mm...
+
+(4958,5002)
+Oye、Tatsuya...
+
+(5002,5086)
+Este tío es mucho más fuerte que tú.
+
+(5107,5132)
+¿Por qué dices eso?
+
+(5141,5190)
+¿De verdad crees
+
+(5190,5227)
+en alguien?
+
+(-1,-1)
+...
+
+(5260,5357)
+Si no puedes creer en alguien más、
+
+(5357,5413)
+¿cómo vas a creer en ti mismo?
+
+(-1,-1)
+...
+
+(5477,5575)
+Este chico siempre ha sido tu amigo.
+
+(5575,5684)
+O sea、siempre ha creído en ti.
+
+(5684,5776)
+Tú nunca lo viste.
+
+(5815,5856)
+Yo... no me di cuenta.
+
+(5874,5923)
+Madre mía...
+
+(5923,5974)
+¿Crees que estás solo?
+
+(5974,6001)
+Espabila.
+
+(6009,6064)
+Ya he 'espabilado'.
+
+(6064,6104)
+Mis propios sentimientos
+
+(6104,6175)
+son mi apoyo
+
+(6175,6243)
+y me han mantenido vivo...
+
+(6259,6306)
+Ridículo...
+
+(6306,6365)
+Eso suena muy solitario.
+
+(-1,-1)
+...
+
+(6386,6462)
+Vivir solo、al final、
+
+(6462,6579)
+es vivir desconfiando de la gente.
+
+(6579,6633)
+Esa actitud
+
+(6633,6682)
+te hará de mente estrecha.
+
+(-1,-1)
+...
+
+(6745,6799)
+Tiene razón...
+
+(6799,6874)
+Siempre he estado solo...
+
+(6874,6930)
+Eso creía...
+
+(6930,7070)
+y creía que era necesario para sobrevivir...
+
+(7070,7110)
+Pero...
+
+(7110,7211)
+Solo sospechaba de todo lo que me rodeaba.
+
+(7211,7298)
+Acabé sin poder ver la realidad.
+
+(7298,7384)
+Había alguien que se preocupaba por mí.
+
+(7415,7512)
+Tenma... Lo siento.
+
+(7587,7634)
+¡Se acabaron los juegos!
+
+(7634,7699)
+¡No olvides que yo decido
+
+(7699,7805)
+si vives o mueres!
+
+(7809,7907)
+Hace poco os apalearon unos críos.
+
+(7907,8001)
+¡No toleraré más flojeras!
+
+(8001,8061)
+¡Consigue el dinero y lárgate!
+
+(8090,8140)
+¿Entendido?
+
+(8140,8244)
+Si sale a la luz lo de hace 15 años...
+
+(8244,8308)
+¡Estáis acabados!
+
+(8308,8381)
+Prepara los 300 millones.
+
+(8381,8451)
+¡Tengo el dato!
+
+(8451,8499)
+¡El DATO!
+
+(8499,8543)
+¡No me hagáis repetirlo!
+
+(8583,8608)
+!?!

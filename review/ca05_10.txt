@@ -1,0 +1,47 @@
+(168,251)
+¿Te duele el pie izquierdo?
+
+(258,281)
+¿Mi pie izquierdo?
+
+(310,355)
+¡¿Qué está pasando!?
+
+(434,477)
+Era el izquierdo...
+
+(506,590)
+Eso me dijeron...
+
+(590,683)
+¿Ese maldito crío nos dio info falsa...?
+
+(760,796)
+¿Por qué pensó que era el otro?
+
+(819,867)
+¿Habrá sido... Tenma?
+
+(883,911)
+¿Dónde está Tenma?
+
+(920,937)
+¿Tenma?
+
+(951,987)
+Estaba junto al ring.
+
+(987,1020)
+¡El tío de blanco!
+
+(1025,1073)
+Ah、ese...
+
+(1073,1144)
+Se fue hace un rato con
+
+(1144,1177)
+unos de la familia Nioka
+
+(-1,-1)
+¡Tengo que encontrar a Tenma ya!

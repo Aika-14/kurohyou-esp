@@ -1,0 +1,20 @@
+(19,47)
+¿Cómo dices?
+
+(47,135)
+¿Eso es verdad?
+
+(139,232)
+Lo vi con mis propios ojos.
+
+(232,306)
+¡No cabe duda!
+
+(306,374)
+Él... él...
+
+(374,418)
+¡tiene un pie lesionado!
+
+(-1,-1)
+!
