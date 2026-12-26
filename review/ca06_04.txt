@@ -1,0 +1,125 @@
+(101,174)
+Esperaba que aparecieras por ahora.
+
+(182,201)
+¿Mm?
+
+(212,277)
+¿Cómo se siente ser sospechoso?
+
+(294,351)
+¿Quieres que te mate?
+
+(361,401)
+Eh、relájate.
+
+(401,472)
+No soy tu enemigo...
+
+(472,542)
+aunque tampoco tu aliado.
+
+(542,611)
+Pero no le diré nada a la policía.
+
+(611,662)
+Tranquilo.
+
+(662,740)
+Bueno... ¿Qué querías preguntar hoy?
+
+(760,837)
+¿Quién mató a Toda? ¿Fue Kuki?
+
+(847,908)
+¿No fuiste tú?
+
+(918,995)
+¡Eh! ¡No tengo tiempo para estas mierdas!
+
+(1004,1094)
+Bromeaba...
+
+(1094,1133)
+Sé que tú
+
+(1133,1195)
+no mataste a Toda.
+
+(1195,1297)
+Así que、¿quieres saber quién fue?
+
+(1297,1343)
+10 millones.
+
+(1349,1400)
+¿No habías dicho que no exprimías
+
+(1400,1445)
+dinero a los críos?
+
+(1456,1512)
+Es cierto...
+
+(1512,1549)
+Pero la verdad、es que
+
+(1549,1613)
+vale eso exactamente.
+
+(-1,-1)
+Bueno...
+
+(1640,1741)
+Vale、te lo apunto también a la cuenta.
+
+(1741,1809)
+Sin embargo、no podré
+
+(1809,1854)
+contártelo todo.
+
+(1861,1879)
+Bueno...
+
+(1889,1934)
+Eres joven.
+
+(1934,1991)
+Deberías pasar por algunos apuros.
+
+(2046,2076)
+¿Quién es?
+
+(2085,2130)
+Se llama Chiaki.
+
+(2130,2203)
+Una hostess que dice ser estudiante universitaria.
+
+(2213,2259)
+¿Dice ser?
+
+(2259,2287)
+¿Qué significa eso?
+
+(2296,2382)
+Si quieres información sobre la familia Kuki、
+
+(2382,2434)
+ella es a quien debes hablar.
+
+(2445,2479)
+¿Dónde la encuentro?
+
+(2506,2588)
+Esto es todo lo que te puedo decir,a cuenta pendiente.
+
+(2588,2621)
+Búscala tú mismo.
+
+(2690,2706)
+Dame.
+
+(2812,2899)
+Suerte、joven...

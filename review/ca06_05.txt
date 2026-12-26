@@ -1,0 +1,389 @@
+(103,166)
+¡Gracias por elegirme!
+
+(166,200)
+¡Soy Chiaki!
+
+(203,227)
+Te estaba esperando.
+
+(233,274)
+¿Ah, sí?
+
+(274,360)
+¿Qué quieres、Ukyo Tatsuya-kun?
+
+(410,497)
+¿Buscas info de la familia Kuki?
+
+(497,571)
+Jeje. ¿Puedo sentarme?
+
+(576,593)
+Claro.
+
+(635,704)
+Con lo que está pasando、
+
+(704,755)
+te sentirás acorralado.
+
+(766,800)
+¿Por qué tienes información
+
+(800,845)
+sobre la familia Kuki?
+
+(847,903)
+Jeje. ¿Curioso?
+
+(935,1033)
+Soy... reportera de una revista
+
+(1033,1086)
+que cubre historias
+
+(1086,1166)
+sobre bares, el negocio del sexo
+
+(1166,1206)
+y el dinero
+
+(1206,1281)
+del subsuelo de Kamurocho.
+
+(1281,1396)
+Ser hostess es fácil,para recopilar información.
+
+(1407,1450)
+¿Cómo sabes de mí?
+
+(1471,1547)
+Supe de Dragon Heat siguiendo
+
+(1547,1624)
+la fuente de ingresos de la familia Kuki.
+
+(1624,1711)
+El otro día un cliente me llevó allí.
+
+(1716,1757)
+Tatsuya-kun...
+
+(1757,1798)
+¡Estuviste genial!
+
+(1819,1901)
+Bueno、seamos directas...
+
+(1901,1965)
+Quiero saber sobre Toda de la familia Kuki.
+
+(2012,2037)
+¿Qué haces?
+
+(2045,2129)
+Últimamente no gano mucho dinero.
+
+(2243,2317)
+No es mucho、pero... servirá.
+
+(2317,2350)
+¡Gracias!
+
+(2410,2459)
+¿Quién mató a Toda、y por qué?
+
+(2479,2552)
+No sé tanto.
+
+(2552,2585)
+Pero...
+
+(2585,2662)
+justo antes de que desapareciera
+
+(2662,2707)
+corría un rumor extraño.
+
+(2714,2742)
+¿Rumor extraño?
+
+(2754,2799)
+Hace un mes el
+
+(2799,2852)
+casino clandestino del clan Tojo fue
+
+(2852,2914)
+registrado por la policía...
+
+(2914,2980)
+Kuki es conocido por lo mucho que cuida
+
+(2980,3063)
+los escapes de información.
+
+(3063,3185)
+Solo un puñado de personas del clan Tojo
+
+(3185,3256)
+sabían del casino.
+
+(3271,3313)
+¿Alguien chivó a la policía?
+
+(3327,3370)
+Así es...
+
+(3370,3434)
+y esa persona tiene rango suficiente
+
+(3434,3531)
+para conocer esa información.
+
+(3531,3612)
+Así que todas las familias del clan Tojo
+
+(3612,3663)
+se pusieron paranoicas...
+
+(3663,3733)
+y buscaron al traidor...
+
+(3733,3798)
+y entonces surgió su nombre...
+
+(3821,3850)
+¿Toda?
+
+(3853,3879)
+Sí.
+
+(3882,3912)
+¿Por qué lo sospecharían?
+
+(3924,4002)
+Corría el rumor de que actuaba por libre
+
+(4002,4039)
+de la familia Kuki.
+
+(4041,4059)
+¡¿Qué?!
+
+(4061,4120)
+Últimamente ganaba mucho dinero
+
+(4120,4229)
+con sus negocios de usura con la mafia china.
+
+(4229,4331)
+Al parecer se hizo un nombre en la familia Kuki.
+
+(4331,4387)
+Lo oí de clientes que trabajan con la policía.
+
+(4412,4461)
+Negocios de usura...
+
+(4461,4530)
+El sitio donde me encontré a Toda
+
+(4530,4577)
+era su oficina de usureros...
+
+(4579,4689)
+Pero por bien que le fuera el negocio...
+
+(4689,4765)
+seguía siendo un subordinado de Kuki.
+
+(4765,4826)
+Así que Kuki se llevaría su parte、¿no?
+
+(4833,4859)
+Claro.
+
+(4874,4914)
+En ese caso...
+
+(4914,4963)
+Seguro que hay
+
+(4963,5013)
+la posibilidad de que
+
+(5013,5071)
+se independizara de Kuki y
+
+(5071,5132)
+se quedara todos los beneficios.
+
+(5136,5226)
+Puede que sea la verdad、pero ¿cómo lo sabes?
+
+(5233,5275)
+Lo dijo él mismo.
+
+(5290,5310)
+¿Quién?
+
+(5312,5348)
+Toda.
+
+(5348,5398)
+Vino aquí una vez.
+
+(5425,5435)
+¡¿Mm?!
+
+(5442,5510)
+Se puso muy borracho... y entonces...
+
+(5535,5573)
+¡Eh!
+
+(5573,5595)
+No os contengáis、
+
+(5595,5633)
+¡servidme la mejor bebida!
+
+(5646,5711)
+¡¿En serio?! ¡Qué chulo!
+
+(5711,5812)
+Jejeje... ¡Claro que lo soy!
+
+(5812,5878)
+¿Quién crees que soy?
+
+(5879,5925)
+¡El negocio te va bien!
+
+(5925,5967)
+¿A qué te dedicas?
+
+(5969,6017)
+¿Mm?
+
+(6017,6085)
+Gestiono un restaurante
+
+(6085,6142)
+y un negocio de financieras.
+
+(6143,6175)
+¡Qué guay!
+
+(6175,6199)
+Oye、oye、
+
+(6199,6229)
+¿qué restaurante?
+
+(6229,6258)
+¿Dónde está?
+
+(6261,6358)
+¿Mm? A ver...
+
+(6358,6410)
+Está en territorio de la familia Kuki.
+
+(6410,6462)
+¿Es el restaurante de Kuki-san?
+
+(6526,6591)
+¡A quién le importa
+
+(6591,6621)
+mi trabajo...!?
+
+(6651,6722)
+Lo... lo siento...
+
+(6733,6838)
+Maldita sea... Ya veréis...
+
+(6838,6914)
+Todo será mío...
+
+(6914,6946)
+Todo...
+
+(6974,7005)
+Ya veo...
+
+(7005,7117)
+Así que Toda y Kuki se enemistaron?
+
+(7128,7194)
+No sé cómo empezó、
+
+(7194,7308)
+pero viendo cómo actuaba Toda、
+
+(7308,7430)
+seguro que acabó llegando
+
+(7430,7481)
+a oídos de Kuki...
+
+(7481,7563)
+y en ese caso、habría desconfiado de Toda.
+
+(7578,7604)
+Tiene sentido.
+
+(7616,7658)
+Y sobre todo...
+
+(7658,7756)
+siendo Toda la mano derecha de Kuki
+
+(7756,7874)
+conocía información solo accesible a los jefes.
+
+(7874,8002)
+Al parecer también registraron un local de Kuki.
+
+(8002,8123)
+El sentido común dice que el traidor era alguien alto.
+
+(8137,8157)
+Ya veo.
+
+(8172,8231)
+Ah... por cierto.
+
+(8231,8308)
+Había otro buscando a Toda.
+
+(8322,8371)
+¿Quién era? ¿Cómo se llamaba?
+
+(8382,8439)
+¿Cómo era...?
+
+(8456,8478)
+¿Takenaka?
+
+(8485,8533)
+¡Sí! ¡Ese es!
+
+(8539,8567)
+¿Qué le dijiste?
+
+(8578,8624)
+Nada.
+
+(8624,8668)
+No llevaba dinero.
+
+(8668,8707)
+Aunque le dije que no、
+
+(8707,8801)
+siguió intentando que hablara.
