@@ -1,0 +1,215 @@
+(195,327)
+¿Mm? ¿Qué、lees el periódico?
+
+(328,372)
+¿Qué significa esto?
+
+(372,404)
+¿Por qué apareció el cuerpo de Toda
+
+(404,466)
+en las montañas de Chichibu!?
+
+(496,532)
+Sí.
+
+(532,614)
+Hallaron su cuerpo.
+
+(614,650)
+No hay más que hablar.
+
+(668,741)
+¡¿Mm?! ¿Por qué te muestras tan tranquilo?
+
+(768,820)
+Después de que lo mataras、
+
+(820,878)
+se enterró su cuerpo.
+
+(878,937)
+Yo no controlaba dónde
+
+(937,997)
+lo enterraron.
+
+(997,1058)
+Y hoy、la policía por casualidad
+
+(1058,1142)
+lo ha desenterrado、por azar.
+
+(1142,1185)
+No hay más que hablar.
+
+(1197,1235)
+¡No te hagas el tonto!
+
+(1235,1306)
+¡Ordenaste matar y enterrar a Toda!
+
+(1306,1344)
+¡¿A que sí!?
+
+(1368,1423)
+¿De qué hablas?
+
+(1423,1533)
+¿Te han dado demasiados golpes en la cabeza?
+
+(1533,1575)
+¡No lo olvides!
+
+(1575,1603)
+El que mató a Toda...
+
+(1603,1661)
+¡fuiste tú、Tatsuya!
+
+(1682,1747)
+No、él seguía vivo.
+
+(1787,1848)
+Por argumentar、digamos que Toda
+
+(1848,1879)
+seguía vivo y que yo ordené
+
+(1879,1948)
+matarlo y enterrarlo.
+
+(1948,1992)
+¿Y qué?
+
+(1992,2040)
+¿A quién creerán?
+
+(2040,2092)
+Tengo el vídeo、¿recuerdas?
+
+(2109,2167)
+¡Me la has jugado, joder!
+
+(2167,2247)
+¡Toda seguía vivo tras aquel suceso!
+
+(2247,2294)
+¡No lo maté yo!
+
+(2300,2333)
+¿De verdad crees que la policía
+
+(2333,2369)
+va a escuchar
+
+(2369,2416)
+a un crío que
+
+(2416,2496)
+está en libertad condicional?
+
+(2516,2558)
+...
+
+(2574,2619)
+Además、hay un
+
+(2619,2677)
+fallo en tu lógica.
+
+(2677,2813)
+¿Qué motivo tendría para matar a Toda、
+
+(2813,2847)
+mi mano derecha?
+
+(2854,2922)
+¡Porque lo vi vivo、lógicamente!
+
+(2948,2991)
+¿Así que crees que por eso
+
+(2991,3066)
+hice que lo enterraran
+
+(3066,3119)
+en un sitio fácil de encontrar?
+
+(3133,3175)
+¡Era para tenerme
+
+(3175,3240)
+atado aquí en Dragon Heat!
+
+(3267,3330)
+Jejeje...
+
+(3330,3388)
+Qué tonto.
+
+(3388,3440)
+Todo lo que dices
+
+(3440,3525)
+son puras conjeturas.
+
+(3537,3599)
+¡No hay otra explicación!
+
+(3627,3705)
+Si quieres que confiese、
+
+(3705,3771)
+necesitarás reunir
+
+(3771,3821)
+pruebas y testimonios.
+
+(3821,3873)
+Aunque es imposible.
+
+(3887,3916)
+¡Lo haré!
+
+(3916,3966)
+¡No dejaré que salgas con la tuya!
+
+(3982,4085)
+¿No te parece peligroso andar por ahí fuera?
+
+(4085,4201)
+Recuerda que、al fin y al cabo、estás en condicional.
+
+(4201,4308)
+Serías el sospechoso número uno del asesinato de Toda.
+
+(4327,4351)
+¡No fui yo!
+
+(4374,4462)
+¿Podrías seguir diciendo que no
+
+(4462,4553)
+si ese vídeo saliera a la luz?
+
+(-1,-1)
+...
+
+(4593,4649)
+Es por tu propio bien.
+
+(4649,4691)
+Solo cállate y concéntrate en ganar
+
+(4691,4782)
+10 combates seguidos en Dragon Heat.
+
+(4817,4883)
+Es cierto que si ando ahora por ahí、
+
+(4883,4965)
+puedo acabar detenido...
+
+(4965,4996)
+¿Qué hago...?

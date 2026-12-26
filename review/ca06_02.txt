@@ -1,0 +1,242 @@
+(29,87)
+¿Qué está pasando?
+
+(87,154)
+¿Qué ha pasado exactamente?
+
+(154,194)
+Cuéntamelo.
+
+(212,246)
+Algo grave.
+
+(276,342)
+No te hagas el distante.
+
+(342,373)
+Solo dímelo.
+
+(-1,-1)
+...
+
+(451,533)
+¿Sigues sin fiarte de mí?
+
+(550,613)
+No es eso...
+
+(613,671)
+Es que... La verdad es...
+
+(716,787)
+Tras separarme de vosotros、
+
+(787,896)
+asalté la oficina de usureros yo solo...
+
+(936,965)
+Y...
+
+(965,1021)
+Parece que maté a un yakuza llamado
+
+(1021,1162)
+'Toda' del clan Tojo que llevaba el tema.
+
+(1162,1282)
+Al parecer un pez gordo del clan Tojo、,uno tal Kuki、lo vio.
+
+(1282,1356)
+Me secuestró la familia Kuki.
+
+(1422,1523)
+Secuestrado por la familia Kuki...
+
+(1538,1594)
+y obligado a pelear en
+
+(1594,1691)
+una arena subterránea llamada Dragon Heat.
+
+(1700,1739)
+Hay más...
+
+(1739,1824)
+Si gano 10 combates seguidos allí
+
+(1824,1854)
+me dijeron que olvidarían
+
+(1854,1925)
+lo de que maté a Toda...
+
+(1925,1968)
+Pero si pierdo...
+
+(1968,2024)
+Me delatarán a la policía
+
+(2024,2060)
+o me matarán.
+
+(2103,2166)
+La policía también me anda buscando.
+
+(2166,2306)
+Takenaka de la sección de menores me persigue.
+
+(2306,2326)
+Pero...
+
+(2350,2386)
+Hace un rato、vi a
+
+(2386,2466)
+Toda、el tío que supuestamente maté.
+
+(2466,2533)
+Quizá mintieron sobre su muerte...
+
+(2550,2617)
+Ya no sabía qué pensar...
+
+(2617,2667)
+No podía confiar en nadie...
+
+(2667,2731)
+Estaba acorralado.
+
+(2731,2823)
+Hasta desconfié de ti、Tenma.
+
+(2874,2970)
+Pero no pienso dejar,que la policía me pille.
+
+(2970,3040)
+¿Ganaré 10 combates en Dragon Heat?
+
+(3040,3103)
+Hasta que no pruebe que Toda vive、tengo que...
+
+(3129,3174)
+¿Hablas en serio?
+
+(3174,3244)
+¿Por eso huyes de Takenaka?
+
+(3244,3270)
+Sí...
+
+(3270,3400)
+Seguro que me siguió,hasta tu tienda.
+
+(3400,3435)
+Por eso estaba allí.
+
+(3437,3489)
+Espera...
+
+(3489,3577)
+Toda... Toda...
+
+(3577,3640)
+El que mataste se llamaba
+
+(3640,3670)
+'Toda'、¿verdad?
+
+(3673,3710)
+Sí.
+
+(3710,3741)
+¿Qué pasa?
+
+(3751,3794)
+Toda...
+
+(3794,3867)
+¡Ah、es el que mencionó Takenaka!
+
+(3867,3887)
+¿Mm?
+
+(3887,3912)
+¿Qué dijo?
+
+(3913,3994)
+Nada del otro mundo.
+
+(3994,4056)
+Cuando me preguntó por ti、
+
+(4056,4133)
+también preguntó por uno tal 'Toda'.
+
+(4133,4160)
+¿Mm?
+
+(4160,4231)
+O sea... Takenaka también buscaba
+
+(4231,4286)
+a Toda?
+
+(4297,4371)
+Parece ser...
+
+(4371,4439)
+Bueno... ¿Cuántos te quedan por ganar?
+
+(4447,4478)
+¿Mm?
+
+(4478,4509)
+Eh...
+
+(4509,4597)
+5. Me quedan 5.
+
+(4597,4636)
+Cada vez voy justo.
+
+(4648,4694)
+¡¿Qué dices!?
+
+(4694,4742)
+¡No eres tú!
+
+(4742,4819)
+¡El Tatsuya que yo conozco no tiene rival!
+
+(4860,4892)
+Antes、
+
+(4892,5017)
+se halló un cuerpo en las,montañas de Chichibu、Saitama.
+
+(5017,5066)
+Por los objetos hallados en el cuerpo、
+
+(5066,5183)
+es Toda Naoki, de 40 años、que regenta un
+
+(5183,5273)
+restaurante en Kamurocho、Tokio.
+
+(5273,5378)
+Hay señales de que recibió,un golpe fatal en la cabeza.
+
+(5378,5478)
+La policía lo trata como asesinato,y está investigando.
+
+(5480,5577)
+El lugar y la hora del crimen aún no están claros、
+
+(5577,5641)
+pero la policía investiga el
+
+(5641,5685)
+sitio donde la víctima fue vista
+
+(5685,5754)
+por última vez y va tras el culpable.

@@ -1,0 +1,110 @@
+(109,133)
+Oye.
+
+(133,194)
+Acaba ya de limpiar.
+
+(194,236)
+Nos toca visita al club de hostess.
+
+(248,288)
+Venga...
+
+(288,321)
+Ahora mismo、
+
+(321,392)
+soy el heredero de este sitio.
+
+(392,418)
+Me caí mientras
+
+(418,511)
+jugaba al tenis por mis lesiones!
+
+(511,583)
+Esta noche、celebro una cena
+
+(583,628)
+con mis colegas del tenis aquí.
+
+(632,735)
+No te preocupes por los detalles.
+
+(735,803)
+Tenma... Sobre lo de antes...
+
+(803,842)
+Gracias.
+
+(842,892)
+Quiero mostrarte mi gratitud.
+
+(920,1014)
+No podía dejar que mataran a un amigo
+
+(1014,1081)
+por unos malditos cerdos、¿o sí?
+
+(1081,1175)
+Asi que te eché una mano...
+
+(1175,1268)
+Estos de Nioka son tontos.
+
+(1268,1341)
+Fue facilísimo engañarlos.
+
+(1355,1404)
+Idiota...
+
+(1404,1502)
+¿Por qué arriesgaste tu vida por mí?
+
+(1502,1598)
+¡Pensaba que me habías vendido!
+
+(1617,1687)
+Jejeje...
+
+(1687,1773)
+Antes moriría yo...
+
+(1773,1831)
+que vender a un amigo.
+
+(1944,2011)
+Jejeje...
+
+(2011,2072)
+Has cambiado、Tatsuya.
+
+(2072,2102)
+¿Desde cuándo
+
+(2102,2167)
+dices 'gracias'?
+
+(2170,2197)
+Idiota...
+
+(2197,2252)
+Es lo normal decir.
+
+(2263,2312)
+No.
+
+(2312,2343)
+Nunca te había oído
+
+(2343,2389)
+decirlo en mi vida.
+
+(2424,2481)
+Ah、es el viejo、Takenaka.
+
+(-1,-1)
+(Nada bueno...)
+
+(2621,2683)
+¡Eh! ¡Espera!
